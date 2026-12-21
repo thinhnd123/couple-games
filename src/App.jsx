@@ -1,6 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import WordCharades from './games/WordCharades';
+import GuessFlag from './games/GuessFlag';
+import GuessProverb from './games/GuessProverb';
 
 export default function App() {
   return (
@@ -8,7 +10,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/game/charades" element={<WordCharades />} />
-        {/* Sau này bạn thêm /game/flag và /game/proverb vào đây */}
+        <Route path="/game/flag" element={<GuessFlag />} />
+        <Route path="/game/proverb" element={<GuessProverb />} />
       </Routes>
     </BrowserRouter>
   );
