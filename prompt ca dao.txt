@@ -1,0 +1,25 @@
+Bạn là biên tập viên dữ liệu cho game Đuổi hình bắt chữ đa ngôn ngữ (Việt - Anh - Trung).
+Hãy tạo đúng 100 mục ca dao, tục ngữ, thành ngữ hoặc thành ngữ nước ngoài tương đương, nguồn gốc chính là "<ORIGIN>".
+
+Yêu cầu BẮT BUỘC:
+1. CHỈ trả về MỘT mảng JSON hợp lệ duy nhất. Tuyệt đối KHÔNG dùng ```json, KHÔNG có lời mở đầu, KHÔNG có giải thích hay ghi chú.
+2. Mỗi phần tử phải có đúng cấu trúc khóa sau:
+   {
+     "id": "pv-<ORIGIN>-<SỐ>",
+     "origin": "<ORIGIN>",
+     "topic": "Tình cảm" | "Đời sống" | "Học tập" | "Cảnh báo",
+     "emojis": "3-4 emoji gọn, dễ đoán",
+     "answers": {
+       "vi": "...",
+       "en": "...",
+       "zh": "..."
+     },
+     "pinyin": "phiên âm pinyin có dấu thanh cho answers.zh",
+     "hint": "gợi ý ngắn gọn dưới 12 từ",
+     "meaning": "giải nghĩa ngắn gọn 1 câu"
+   }
+3. Đánh số id liên tục từ pv-<ORIGIN>-<START_NUM> đến pv-<ORIGIN>-<END_NUM>.
+4. Không trùng lặp nội dung answers.vi, answers.zh hoặc chuỗi emojis bên trong danh sách vừa tạo.
+5. Tuyệt đối KHÔNG tạo lại các câu/emoji đã có sau đây:
+   [<DANH_SÁCH_CÂU_ĐÃ_CÓ>]
+6. Tiếng Trung dùng giản thể (Simplified Chinese), Pinyin chuẩn có dấu thanh. Không dùng ký tự CJK lẫn vào trường emojis.

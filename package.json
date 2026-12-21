@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "clean:words": "node scripts/dedupe-charades.mjs"
+    "clean:words": "node scripts/dedupe-charades.mjs",
+    "clean:proverbs": "node scripts/dedupe-proverbs.mjs"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

@@ -10,18 +10,30 @@ import {
   Trash2,
   Send,
   SkipForward,
+  Loader2,
 } from 'lucide-react';
-import { proverbsData, PROVERB_TOPICS } from '../data/proverbs';
+import {
+  loadProverbs,
+  PROVERB_ORIGINS,
+  PROVERB_TOPICS,
+} from '../data/proverbs';
 
 const TOTAL_ROUNDS = 8;
 const ROUND_TIME = 30;
-const STORAGE_PREFIX = 'couple-games:seen-proverbs:v1';
+const STORAGE_PREFIX = 'couple-games:seen-proverbs:v2';
 
-const getStorageKey = (topic) => `${STORAGE_PREFIX}:${topic}`;
+const ORIGIN_LABELS = {
+  all: 'Tất cả',
+  vi: '🇻🇳 Việt',
+  en: '🇬🇧 Anh',
+  zh: '🇨🇳 Trung',
+};
 
-function readSeenIds(topic) {
+const getStorageKey = (origin, topic) => `${STORAGE_PREFIX}:${origin}:${topic}`;
+
+function readSeenIds(origin, topic) {
   try {
-    const raw = window.localStorage.getItem(getStorageKey(topic));
+    const raw = window.localStorage.getItem(getStorageKey(origin, topic));
     const parsed = raw ? JSON.parse(raw) : [];
     return Array.isArray(parsed) ? parsed : [];
   } catch {
@@ -29,10 +41,10 @@ function readSeenIds(topic) {
   }
 }
 
-function writeSeenIds(topic, ids) {
+function writeSeenIds(origin, topic, ids) {
   try {
     window.localStorage.setItem(
-      getStorageKey(topic),
+      getStorageKey(origin, topic),
       JSON.stringify([...new Set(ids)])
     );
   } catch {
@@ -40,23 +52,32 @@ function writeSeenIds(topic, ids) {
   }
 }
 
-function clearSeenIds(topic) {
+function clearSeenIds(origin, topic) {
   try {
-    window.localStorage.removeItem(getStorageKey(topic));
+    window.localStorage.removeItem(getStorageKey(origin, topic));
   } catch {
     // Bỏ qua nếu trình duyệt chặn localStorage
   }
 }
 
-const normalizeAnswer = (text = '') =>
+const normalizeInput = (text = '') =>
   text
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/đ/g, 'd')
-    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+
+function isAnswerMatch(userInput, answerText) {
+  const target = normalizeInput(userInput);
+  if (!target) return false;
+  const variants = String(answerText || '')
+    .split('/')
+    .map((part) => normalizeInput(part));
+  return variants.includes(target);
+}
 
 const shuffleArray = (arr) => {
   const copy = [...arr];
@@ -67,13 +88,20 @@ const shuffleArray = (arr) => {
   return copy;
 };
 
-function buildQuestions(topic, seenIds) {
-  const pool =
-    topic === 'all'
-      ? proverbsData
-      : proverbsData.filter((item) => item.topic === topic);
+function getAnswerByLang(item, answerLang) {
+  return (
+    item.answers?.[answerLang] ||
+    item.answers?.vi ||
+    item.answers?.en ||
+    item.answers?.zh ||
+    ''
+  );
+}
 
-  const source = pool.length >= 4 ? pool : proverbsData;
+function buildQuestions(pool, topic, seenIds, answerLang) {
+  const filtered =
+    topic === 'all' ? pool : pool.filter((item) => item.topic === topic);
+  const source = filtered.length >= 4 ? filtered : pool;
   const seenSet = new Set(seenIds);
 
   let unseen = source.filter((item) => !seenSet.has(item.id));
@@ -91,7 +119,7 @@ function buildQuestions(topic, seenIds) {
 
   const questions = targets.map((correct) => {
     const distractors = shuffleArray(
-      proverbsData.filter((item) => item.id !== correct.id)
+      pool.filter((item) => item.id !== correct.id)
     ).slice(0, 3);
     return {
       correct,
@@ -103,13 +131,17 @@ function buildQuestions(topic, seenIds) {
     ? targets.map((t) => t.id)
     : [...seenSet, ...targets.map((t) => t.id)];
 
-  return { questions, nextSeenIds, didReset };
+  return { questions, nextSeenIds, didReset, poolCount: source.length };
 }
 
 export default function GuessProverb() {
-  const [gameState, setGameState] = useState('start'); // start | playing | finished
+  const [gameState, setGameState] = useState('start'); // start | loading | playing | finished
+  const [origin, setOrigin] = useState('all');
   const [topic, setTopic] = useState('all');
+  const [answerLang, setAnswerLang] = useState('vi'); // vi | en | zh
   const [mode, setMode] = useState('choice'); // choice | type
+
+  const [pool, setPool] = useState([]);
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -117,19 +149,34 @@ export default function GuessProverb() {
 
   const [showHint, setShowHint] = useState(false);
   const [typedValue, setTypedValue] = useState('');
-  const [result, setResult] = useState(null); // null | { status: 'correct' | 'wrong' | 'timeout', pickedId? }
-  const [seenCount, setSeenCount] = useState(() => readSeenIds('all').length);
+  const [result, setResult] = useState(null);
+  const [seenCount, setSeenCount] = useState(() => readSeenIds('all', 'all').length);
   const [resetNotice, setResetNotice] = useState(false);
-
-  const topicPoolSize = useMemo(() => {
-    if (topic === 'all') return proverbsData.length;
-    return proverbsData.filter((item) => item.topic === topic).length;
-  }, [topic]);
+  const [errorMsg, setErrorMsg] = useState('');
 
   useEffect(() => {
-    setSeenCount(readSeenIds(topic).length);
+    let active = true;
+    loadProverbs(origin)
+      .then((data) => {
+        if (active) setPool(data);
+      })
+      .catch(() => {
+        if (active) setErrorMsg('Không tải được kho ca dao/tục ngữ.');
+      });
+    return () => {
+      active = false;
+    };
+  }, [origin]);
+
+  const topicPoolSize = useMemo(() => {
+    if (topic === 'all') return pool.length;
+    return pool.filter((item) => item.topic === topic).length;
+  }, [pool, topic]);
+
+  useEffect(() => {
+    setSeenCount(readSeenIds(origin, topic).length);
     setResetNotice(false);
-  }, [topic]);
+  }, [origin, topic]);
 
   const currentQuestion = questions[currentIndex];
 
@@ -155,29 +202,41 @@ export default function GuessProverb() {
     return () => clearInterval(timer);
   }, [gameState, result, timeLeft]);
 
-  const startGame = () => {
-    const existingSeen = readSeenIds(topic);
-    const { questions: deck, nextSeenIds, didReset } = buildQuestions(
-      topic,
-      existingSeen
-    );
+  const startGame = async () => {
+    setErrorMsg('');
+    setGameState('loading');
+    try {
+      const latestPool = pool.length > 0 ? pool : await loadProverbs(origin);
+      if (pool.length === 0) setPool(latestPool);
 
-    writeSeenIds(topic, nextSeenIds);
-    setSeenCount(nextSeenIds.length);
-    setResetNotice(didReset);
+      const existingSeen = readSeenIds(origin, topic);
+      const { questions: deck, nextSeenIds, didReset } = buildQuestions(
+        latestPool,
+        topic,
+        existingSeen,
+        answerLang
+      );
 
-    setQuestions(deck);
-    setCurrentIndex(0);
-    setScore(0);
-    setTimeLeft(ROUND_TIME);
-    setShowHint(false);
-    setTypedValue('');
-    setResult(null);
-    setGameState('playing');
+      writeSeenIds(origin, topic, nextSeenIds);
+      setSeenCount(nextSeenIds.length);
+      setResetNotice(didReset);
+
+      setQuestions(deck);
+      setCurrentIndex(0);
+      setScore(0);
+      setTimeLeft(ROUND_TIME);
+      setShowHint(false);
+      setTypedValue('');
+      setResult(null);
+      setGameState('playing');
+    } catch {
+      setErrorMsg('Lỗi tải dữ liệu. Vui lòng thử lại.');
+      setGameState('start');
+    }
   };
 
   const handleClearHistory = () => {
-    clearSeenIds(topic);
+    clearSeenIds(origin, topic);
     setSeenCount(0);
     setResetNotice(false);
   };
@@ -186,18 +245,14 @@ export default function GuessProverb() {
     if (result !== null || !currentQuestion) return;
     const isCorrect = option.id === currentQuestion.correct.id;
     if (isCorrect) setScore((s) => s + 1);
-    setResult({
-      status: isCorrect ? 'correct' : 'wrong',
-      pickedId: option.id,
-    });
+    setResult({ status: isCorrect ? 'correct' : 'wrong' });
   };
 
   const handleSubmitTyped = (e) => {
     e.preventDefault();
     if (result !== null || !currentQuestion || !typedValue.trim()) return;
-    const isCorrect =
-      normalizeAnswer(typedValue) ===
-      normalizeAnswer(currentQuestion.correct.answer);
+    const expected = getAnswerByLang(currentQuestion.correct, answerLang);
+    const isCorrect = isAnswerMatch(typedValue, expected);
     if (isCorrect) setScore((s) => s + 1);
     setResult({ status: isCorrect ? 'correct' : 'wrong' });
   };
@@ -209,7 +264,6 @@ export default function GuessProverb() {
 
   return (
     <div className="min-h-screen flex flex-col p-6 max-w-md mx-auto">
-      {/* Header */}
       <div className="flex items-center justify-between mb-6">
         <Link
           to="/"
@@ -233,16 +287,32 @@ export default function GuessProverb() {
         )}
       </div>
 
-      {/* Start screen */}
       {gameState === 'start' && (
         <div className="flex-1 flex flex-col items-center justify-center text-center">
           <div className="bg-purple-100 text-purple-500 p-4 rounded-3xl mb-4">
             <Sparkles size={40} />
           </div>
           <h2 className="text-3xl font-bold mb-2">Đuổi Hình Bắt Chữ</h2>
-          <p className="text-gray-500 mb-5 px-2">
-            Nhìn chuỗi emoji và đoán đúng câu ca dao, tục ngữ Việt Nam!
+          <p className="text-gray-500 mb-4 px-2">
+            Kho ca dao, tục ngữ & thành ngữ Việt – Anh – Trung.
           </p>
+
+          {/* Nguồn câu */}
+          <div className="w-full flex flex-wrap justify-center gap-2 mb-3">
+            {PROVERB_ORIGINS.map((item) => (
+              <button
+                key={item}
+                onClick={() => setOrigin(item)}
+                className={`px-3.5 py-2 rounded-full text-xs font-bold border transition-all ${
+                  origin === item
+                    ? 'bg-love-primary text-white border-love-primary shadow-sm'
+                    : 'bg-white text-love-dark border-pink-100 hover:bg-pink-50'
+                }`}
+              >
+                {ORIGIN_LABELS[item]}
+              </button>
+            ))}
+          </div>
 
           {/* Chủ đề */}
           <div className="w-full flex flex-wrap justify-center gap-2 mb-4">
@@ -250,19 +320,19 @@ export default function GuessProverb() {
               <button
                 key={item}
                 onClick={() => setTopic(item)}
-                className={`px-3.5 py-2 rounded-full text-xs font-bold border transition-all ${
+                className={`px-3 py-1.5 rounded-full text-xs font-bold border transition-all ${
                   topic === item
-                    ? 'bg-love-primary text-white border-love-primary shadow-sm'
+                    ? 'bg-purple-500 text-white border-purple-500 shadow-sm'
                     : 'bg-white text-love-dark border-pink-100 hover:bg-pink-50'
                 }`}
               >
-                {item === 'all' ? 'Tất cả' : item}
+                {item === 'all' ? 'Mọi chủ đề' : item}
               </button>
             ))}
           </div>
 
           {/* Tiến độ chống lặp */}
-          <div className="flex items-center gap-3 text-xs font-semibold text-gray-500 mb-5">
+          <div className="flex items-center gap-3 text-xs font-semibold text-gray-500 mb-4">
             <span className="bg-white px-3.5 py-1.5 rounded-full border border-pink-100">
               Đã chơi: {Math.min(seenCount, topicPoolSize)}/{topicPoolSize} câu
             </span>
@@ -277,8 +347,28 @@ export default function GuessProverb() {
             )}
           </div>
 
-          {/* Chế độ chơi */}
-          <div className="flex gap-2 bg-white p-1.5 rounded-full shadow-sm mb-7">
+          {/* Ngôn ngữ đáp án & chế độ */}
+          <div className="flex gap-2 bg-white p-1.5 rounded-full shadow-sm mb-3">
+            {[
+              { id: 'vi', label: 'Đáp án Việt' },
+              { id: 'en', label: 'English' },
+              { id: 'zh', label: '中文' },
+            ].map((item) => (
+              <button
+                key={item.id}
+                onClick={() => setAnswerLang(item.id)}
+                className={`px-4 py-1.5 rounded-full font-bold text-xs transition-all ${
+                  answerLang === item.id
+                    ? 'bg-love-primary text-white shadow-sm'
+                    : 'text-gray-500 hover:bg-pink-50'
+                }`}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="flex gap-2 bg-white p-1.5 rounded-full shadow-sm mb-6">
             {[
               { id: 'choice', label: 'Trắc nghiệm' },
               { id: 'type', label: 'Tự gõ đáp án' },
@@ -286,7 +376,7 @@ export default function GuessProverb() {
               <button
                 key={item.id}
                 onClick={() => setMode(item.id)}
-                className={`px-5 py-2 rounded-full font-bold text-sm transition-all ${
+                className={`px-5 py-1.5 rounded-full font-bold text-xs transition-all ${
                   mode === item.id
                     ? 'bg-love-primary text-white shadow-sm'
                     : 'text-gray-500 hover:bg-pink-50'
@@ -297,6 +387,10 @@ export default function GuessProverb() {
             ))}
           </div>
 
+          {errorMsg && (
+            <p className="text-rose-500 text-xs font-semibold mb-3">{errorMsg}</p>
+          )}
+
           <button
             onClick={startGame}
             className="bg-love-primary text-white text-xl font-bold px-12 py-4 rounded-full shadow-lg shadow-pink-300 active:scale-95 transition-transform"
@@ -306,14 +400,20 @@ export default function GuessProverb() {
         </div>
       )}
 
-      {/* Playing screen */}
+      {gameState === 'loading' && (
+        <div className="flex-1 flex flex-col items-center justify-center text-love-primary gap-3">
+          <Loader2 size={40} className="animate-spin" />
+          <p className="font-bold">Đang tải kho câu hỏi...</p>
+        </div>
+      )}
+
       {gameState === 'playing' && currentQuestion && (
         <div className="flex-1 flex flex-col justify-between pb-4">
           <div>
             {resetNotice && currentIndex === 0 && (
               <div className="text-center mb-2">
                 <span className="inline-block bg-pink-100 text-love-primary text-xs font-bold px-3.5 py-1 rounded-full">
-                  Đã chơi hết vòng — tự làm mới chủ đề này!
+                  Đã chơi hết vòng — tự làm mới bộ lọc này!
                 </span>
               </div>
             )}
@@ -327,9 +427,14 @@ export default function GuessProverb() {
                 transition={{ duration: 0.2 }}
                 className="bg-white rounded-[2rem] p-7 shadow-xl shadow-pink-100 border-4 border-pink-100 text-center"
               >
-                <span className="inline-block bg-purple-100 text-purple-600 text-xs font-bold px-3.5 py-1 rounded-full mb-5">
-                  {currentQuestion.correct.topic}
-                </span>
+                <div className="flex items-center justify-center gap-2 mb-5">
+                  <span className="bg-purple-100 text-purple-600 text-xs font-bold px-3 py-1 rounded-full">
+                    {currentQuestion.correct.topic}
+                  </span>
+                  <span className="bg-pink-100 text-love-primary text-xs font-bold px-3 py-1 rounded-full">
+                    {ORIGIN_LABELS[currentQuestion.correct.origin] || 'Đa ngữ'}
+                  </span>
+                </div>
 
                 <div className="text-5xl leading-relaxed tracking-wider my-4 select-none">
                   {currentQuestion.correct.displayEmojis ||
@@ -354,7 +459,6 @@ export default function GuessProverb() {
               </motion.div>
             </AnimatePresence>
 
-            {/* Giải thích đáp án sau khi trả lời */}
             {result && (
               <motion.div
                 initial={{ y: 12, opacity: 0 }}
@@ -373,8 +477,13 @@ export default function GuessProverb() {
                     : 'Chưa đúng rồi!'}
                 </div>
                 <div className="font-bold text-love-dark">
-                  Đáp án: {currentQuestion.correct.answer}
+                  Đáp án: {getAnswerByLang(currentQuestion.correct, answerLang)}
                 </div>
+                {answerLang === 'zh' && currentQuestion.correct.pinyin && (
+                  <div className="text-xs text-pink-600 font-semibold mt-0.5">
+                    Pinyin: {currentQuestion.correct.pinyin}
+                  </div>
+                )}
                 <p className="text-xs opacity-90 mt-1">
                   {currentQuestion.correct.meaning}
                 </p>
@@ -390,7 +499,6 @@ export default function GuessProverb() {
             )}
           </div>
 
-          {/* Khu vực trả lời */}
           {!result && mode === 'choice' && (
             <div className="grid grid-cols-1 gap-2.5 mt-5">
               {currentQuestion.options.map((opt) => (
@@ -399,7 +507,7 @@ export default function GuessProverb() {
                   onClick={() => handleChoice(opt)}
                   className="w-full py-3.5 px-4 rounded-2xl border-2 border-pink-100 bg-white text-love-dark font-bold text-base text-left hover:bg-pink-50 active:scale-[0.98] transition-all"
                 >
-                  {opt.answer}
+                  {getAnswerByLang(opt, answerLang)}
                 </button>
               ))}
             </div>
@@ -411,7 +519,7 @@ export default function GuessProverb() {
                 type="text"
                 value={typedValue}
                 onChange={(e) => setTypedValue(e.target.value)}
-                placeholder="Gõ câu ca dao, tục ngữ (không dấu cũng được)..."
+                placeholder="Gõ đáp án (tiếng Việt không dấu cũng được)..."
                 className="w-full px-4 py-3.5 rounded-2xl border-2 border-pink-200 bg-white text-love-dark font-semibold focus:outline-none focus:border-love-primary"
               />
               <div className="grid grid-cols-3 gap-2">
@@ -434,7 +542,6 @@ export default function GuessProverb() {
         </div>
       )}
 
-      {/* Finished screen */}
       {gameState === 'finished' && (
         <div className="flex-1 flex flex-col items-center justify-center text-center">
           <div className="bg-amber-100 p-6 rounded-full text-amber-500 mb-6">
