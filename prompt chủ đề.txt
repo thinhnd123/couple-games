@@ -1,0 +1,19 @@
+Hãy đóng vai chuyên gia dữ liệu từ vựng cho game Diễn tả từ (Việt - Anh - Trung).
+Tạo đúng 500 mục từ vựng mới thuộc chủ đề "<TÊN_CHỦ_ĐỀ>", phù hợp để diễn tả hành động/cảm xúc/đồ vật/tình huống đời sống.
+
+Ràng buộc BẮT BUỘC:
+1. Chỉ trả về MỘT mảng JSON hợp lệ duy nhất. Không có markdown ```json, không có lời mở đầu hay giải thích.
+2. Mỗi phần tử phải có đủ đúng 6 khóa:
+   {
+     "id": "<PREFIX_ID>-1",
+     "category": "<TÊN_CHỦ_ĐỀ>",
+     "vi": "...",
+     "en": "...",
+     "zh": "...",
+     "pinyin": "..."
+   }
+3. Không trùng lặp nghĩa tiếng Việt, tiếng Anh hoặc tiếng Trung bên trong danh sách này.
+4. Tuyệt đối KHÔNG tạo lại các từ đã có sau đây:
+   [<DANH_SÁCH_TỪ_ĐÃ_CÓ>]
+5. Tiếng Trung dùng giản thể (Simplified Chinese), Pinyin có dấu thanh chuẩn.
+6. ID đánh số liên tục từ <PREFIX_ID>-1 đến <PREFIX_ID>-500.
