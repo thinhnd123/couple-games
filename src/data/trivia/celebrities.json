@@ -1,0 +1,492 @@
+[
+{
+"id": "cb-vn-2",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào được mệnh danh là 'Họa mi tóc nâu'?",
+"answer": "Mỹ Tâm",
+"clues": ["Có chất giọng khỏe và phong cách trình diễn cuốn hút.", "Từng nổi tiếng với ca khúc Ước gì và Người hãy quên em đi."],
+"funFact": "Mỹ Tâm từng nhận giải thưởng Âm nhạc châu Âu MTV EMA.",
+"options": ["Hồ Ngọc Hà", "Mỹ Tâm", "Đông Nhi", "Minh Hằng"]
+},
+{
+"id": "cb-vn-3",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào được khán giả gọi là 'Ông hoàng nhạc Việt'?",
+"answer": "Đàm Vĩnh Hưng",
+"clues": ["Nổi tiếng với phong cách biểu diễn sôi động.", "Có các ca khúc như Say tình và Biển tình."],
+"funFact": "Anh từng được trao nhiều giải thưởng âm nhạc trong nước.",
+"options": ["Lam Trường", "Quang Dũng", "Đàm Vĩnh Hưng", "Tuấn Hưng"]
+},
+{
+"id": "cb-vn-4",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào đóng vai Phương trong phim Mắt biếc?",
+"answer": "Đỗ Khánh Vân",
+"clues": ["Cô có vẻ ngoài trẻ trung và nụ cười dễ nhận biết.", "Nhân vật của cô là cô gái có tình cảm với Ngạn."],
+"funFact": "Mắt biếc được chuyển thể từ tiểu thuyết cùng tên của Nguyễn Nhật Ánh.",
+"options": ["Ninh Dương Lan Ngọc", "Kaity Nguyễn", "Jun Vũ", "Đỗ Khánh Vân"]
+},
+{
+"id": "cb-vn-5",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam nghệ sĩ nào nổi tiếng với biệt danh 'Hoài Linh'?",
+"answer": "Võ Nguyễn Hoài Linh",
+"clues": ["Là nghệ sĩ hài được nhiều thế hệ khán giả yêu thích.", "Từng tham gia chương trình Ơn giời, cậu đây rồi!."],
+"funFact": "Anh có khả năng hóa thân thành nhiều nhân vật với giọng nói vùng miền khác nhau.",
+"options": ["Trấn Thành", "Võ Nguyễn Hoài Linh", "Trường Giang", "Xuân Hinh"]
+},
+{
+"id": "cb-vn-6",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào thể hiện ca khúc Em gái mưa?",
+"answer": "Hương Tràm",
+"clues": ["Cô từng đăng quang một cuộc thi hát trên truyền hình.", "Ca khúc nổi tiếng này kể về tình cảm đơn phương của một cô gái."],
+"funFact": "Em gái mưa từng trở thành hiện tượng âm nhạc trên các bảng xếp hạng Việt Nam.",
+"options": ["Bích Phương", "Hòa Minzy", "Hương Tràm", "Văn Mai Hương"]
+},
+{
+"id": "cb-vn-7",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nam diễn viên đóng vai Dương trong phim Chàng vợ của em?",
+"answer": "Thái Hòa",
+"clues": ["Anh nổi tiếng với khả năng diễn hài tự nhiên.", "Từng đóng nhiều phim điện ảnh ăn khách như Để Mai tính."],
+"funFact": "Anh được khán giả yêu thích nhờ khả năng biến hóa giữa hài và chính kịch.",
+"options": ["Trường Giang", "Thái Hòa", "Kiều Minh Tuấn", "Hứa Vĩ Văn"]
+},
+{
+"id": "cb-vn-8",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào được biết đến qua bài hát Bùa yêu?",
+"answer": "Bích Phương",
+"clues": ["Cô từng gây chú ý với phong cách âm nhạc hài hước, độc đáo.", "Một bài hát nổi tiếng khác của cô là Bao giờ lấy chồng."],
+"funFact": "MV Bùa yêu được phát hành vào năm 2018.",
+"options": ["Bích Phương", "Min", "Chi Pu", "Erik"]
+},
+{
+"id": "cb-vn-9",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nam rapper nổi tiếng với ca khúc Hai triệu năm?",
+"answer": "Đen Vâu",
+"clues": ["Anh thường xuất hiện với phong cách giản dị.", "Các bài hát của anh có lời ca gần gũi và giàu suy ngẫm."],
+"funFact": "Anh từng làm công việc thu gom rác trước khi nổi tiếng với âm nhạc.",
+"options": ["Binz", "Karik", "Đen Vâu", "Wowy"]
+},
+{
+"id": "cb-vn-10",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào đóng vai Linh trong phim Gái già lắm chiêu?",
+"answer": "Ninh Dương Lan Ngọc",
+"clues": ["Cô từng đoạt giải Cánh diều vàng.", "Cô còn tham gia chương trình Chạy đi chờ chi."],
+"funFact": "Vai diễn Nương trong Cánh đồng bất tận giúp cô được chú ý rộng rãi.",
+"options": ["Ninh Dương Lan Ngọc", "Diễm My 9X", "Kaity Nguyễn", "Midu"]
+},
+{
+"id": "cb-vn-11",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là người dẫn chương trình quen thuộc của Rap Việt mùa đầu tiên?",
+"answer": "Trấn Thành",
+"clues": ["Anh là nghệ sĩ đa năng hoạt động trong lĩnh vực hài và điện ảnh.", "Anh từng dẫn nhiều chương trình giải trí nổi tiếng."],
+"funFact": "Anh từng đạo diễn bộ phim điện ảnh Bố già.",
+"options": ["Ngô Kiến Huy", "Trường Giang", "Đại Nghĩa", "Trấn Thành"]
+},
+{
+"id": "cb-vn-12",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào nổi tiếng với ca khúc Sau tất cả?",
+"answer": "Erik",
+"clues": ["Anh từng là thành viên của một nhóm nhạc nam.", "Anh có nhiều bản hit ballad được giới trẻ yêu thích."],
+"funFact": "Sau tất cả là một trong những ca khúc tạo dấu ấn đầu tiên trong sự nghiệp của anh.",
+"options": ["Sơn Tùng M-TP", "Erik", "Noo Phước Thịnh", "Isaac"]
+},
+{
+"id": "cb-vn-13",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào được gọi là 'Nữ hoàng giải trí'?",
+"answer": "Hồ Ngọc Hà",
+"clues": ["Cô từng hoạt động với vai trò người mẫu trước khi ca hát.", "Cô nổi tiếng với ca khúc Cả một trời thương nhớ."],
+"funFact": "Cô từng làm huấn luyện viên trong nhiều chương trình tìm kiếm tài năng.",
+"options": ["Mỹ Tâm", "Đông Nhi", "Hồ Ngọc Hà", "Thu Minh"]
+},
+{
+"id": "cb-vn-14",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào thể hiện bài hát Lạc trôi?",
+"answer": "Sơn Tùng M-TP",
+"clues": ["Anh nổi tiếng với phong cách thời trang cá tính.", "Một ca khúc đình đám khác của anh là Nơi này có anh."],
+"funFact": "MV Lạc trôi có sự kết hợp giữa hình ảnh cổ trang và âm nhạc hiện đại.",
+"options": ["Soobin Hoàng Sơn", "Sơn Tùng M-TP", "Bùi Anh Tuấn", "Noo Phước Thịnh"]
+},
+{
+"id": "cb-vn-15",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nữ diễn viên chính trong phim Tiệc trăng máu?",
+"answer": "Thu Trang",
+"clues": ["Cô là nghệ sĩ hài nổi tiếng ở miền Nam.", "Cô từng tham gia phim Chị Mười Ba."],
+"funFact": "Tiệc trăng máu là phiên bản Việt của bộ phim Italy Perfect Strangers.",
+"options": ["Thu Trang", "Puka", "Diệu Nhi", "Hari Won"]
+},
+{
+"id": "cb-vn-16",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào nổi tiếng với ca khúc Nàng thơ?",
+"answer": "Hoàng Dũng",
+"clues": ["Anh có chất giọng ấm áp và thường sáng tác nhạc.", "Anh từng gây chú ý qua chương trình Giọng hát Việt."],
+"funFact": "Nàng thơ là một trong những ca khúc nổi bật trong album 25.",
+"options": ["Vũ.", "Hoàng Dũng", "Trung Quân", "Hà Anh Tuấn"]
+},
+{
+"id": "cb-vn-17",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào thể hiện ca khúc Đi đu đưa đi?",
+"answer": "Bích Phương",
+"clues": ["Cô có phong cách âm nhạc trẻ trung và vui nhộn.", "Cô từng tham gia Vietnam Idol."],
+"funFact": "Ca khúc này được yêu thích nhờ giai điệu bắt tai và vũ đạo vui nhộn.",
+"options": ["Min", "Hòa Minzy", "Bích Phương", "Tóc Tiên"]
+},
+{
+"id": "cb-vn-18",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam diễn viên nào đóng vai Thái trong phim Cây táo nở hoa?",
+"answer": "Thái Hòa",
+"clues": ["Anh là gương mặt quen thuộc của màn ảnh Việt.", "Anh từng tham gia phim Tèo Em."],
+"funFact": "Cây táo nở hoa là bộ phim truyền hình khai thác tình cảm gia đình.",
+"options": ["Hồng Đăng", "Thái Hòa", "Quốc Trường", "Nghệ sĩ Trung Dân"]
+},
+{
+"id": "cb-vn-19",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là thành viên nhóm nhạc 365 từng đóng phim Tấm Cám: Chuyện chưa kể?",
+"answer": "Isaac",
+"clues": ["Anh từng là trưởng nhóm nhạc nam nổi tiếng.", "Anh còn tham gia phim Anh trai yêu quái."],
+"funFact": "Nhóm nhạc 365 từng có nhiều ca khúc được giới trẻ yêu thích.",
+"options": ["Will", "Jun Phạm", "S.T Sơn Thạch", "Isaac"]
+},
+{
+"id": "cb-vn-20",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào đóng vai chính trong phim Em chưa 18?",
+"answer": "Kaity Nguyễn",
+"clues": ["Cô gây chú ý ngay từ bộ phim điện ảnh đầu tay.", "Cô từng đóng phim Tiệc trăng máu."],
+"funFact": "Em chưa 18 là một trong những phim Việt có doanh thu nổi bật năm 2017.",
+"options": ["Midu", "Kaity Nguyễn", "Jun Vũ", "Chi Pu"]
+},
+{
+"id": "cb-vn-21",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào nổi tiếng với ca khúc Đừng như thói quen?",
+"answer": "JayKii",
+"clues": ["Anh từng tham gia Vietnam Idol.", "Bài hát nổi tiếng này là bản song ca về tình yêu tan vỡ."],
+"funFact": "Ca khúc được thể hiện cùng một nữ ca sĩ có giọng hát nội lực.",
+"options": ["Trung Quân", "JayKii", "Erik", "Bùi Anh Tuấn"]
+},
+{
+"id": "cb-vn-22",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nữ ca sĩ thể hiện ca khúc Rời bỏ?",
+"answer": "Hòa Minzy",
+"clues": ["Cô từng giành giải quán quân một chương trình truyền hình thực tế.", "Cô có bài hát nổi tiếng về tình yêu với hình ảnh cổ trang."],
+"funFact": "Rời bỏ là một trong những bản ballad nổi bật của cô.",
+"options": ["Hòa Minzy", "Văn Mai Hương", "Hương Tràm", "Bảo Anh"]
+},
+{
+"id": "cb-vn-23",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nghệ sĩ hài nào nổi tiếng với biệt danh Mười Khó?",
+"answer": "Trường Giang",
+"clues": ["Anh có quê gốc ở miền Trung.", "Anh từng dẫn chương trình Ơn giời, cậu đây rồi!."],
+"funFact": "Anh từng đóng vai chính trong phim 49 ngày.",
+"options": ["Trấn Thành", "Hoài Linh", "Trường Giang", "Chí Tài"]
+},
+{
+"id": "cb-vn-24",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào được biết đến với ca khúc Có em chờ?",
+"answer": "Min",
+"clues": ["Cô từng là thành viên nhóm nhảy St.319.", "Cô có nhiều MV mang phong cách trẻ trung, lãng mạn."],
+"funFact": "Có em chờ là ca khúc kết hợp cùng rapper Mr.A.",
+"options": ["Chi Pu", "Min", "Tóc Tiên", "Bảo Anh"]
+},
+{
+"id": "cb-vn-25",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào nổi tiếng với bài hát Phía sau một cô gái?",
+"answer": "Soobin Hoàng Sơn",
+"clues": ["Anh từng hoạt động trong nhóm SpaceSpeakers.", "Anh có phong cách âm nhạc pha trộn R&B và pop."],
+"funFact": "Ca khúc này từng tạo nên trào lưu cover rộng rãi trên mạng xã hội.",
+"options": ["Soobin Hoàng Sơn", "Đức Phúc", "Erik", "Sơn Tùng M-TP"]
+},
+{
+"id": "cb-vn-26",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào thủ vai Nhã Phương trong phim Tuổi thanh xuân?",
+"answer": "Nhã Phương",
+"clues": ["Cô có gương mặt dịu dàng và thường đóng vai tình cảm.", "Cô từng tham gia phim Cây táo nở hoa."],
+"funFact": "Cô từng nhận giải Nữ diễn viên ấn tượng tại VTV Awards.",
+"options": ["Nhã Phương", "Lan Phương", "Bảo Thanh", "Phương Oanh"]
+},
+{
+"id": "cb-vn-27",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào thể hiện ca khúc Ánh nắng của anh?",
+"answer": "Đức Phúc",
+"clues": ["Anh từng giành ngôi quán quân Giọng hát Việt.", "Anh có giọng hát giàu cảm xúc và thường hát nhạc tình yêu."],
+"funFact": "Ca khúc này từng xuất hiện trong bộ phim Chờ em đến ngày mai.",
+"options": ["Bùi Anh Tuấn", "Noo Phước Thịnh", "Đức Phúc", "Erik"]
+},
+{
+"id": "cb-vn-28",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào nổi tiếng với ca khúc Ngày mai?",
+"answer": "Tóc Tiên",
+"clues": ["Cô từng hoạt động nghệ thuật ở nước ngoài.", "Bản phối Vũ điệu cồng chiêng từng gây sốt."],
+"funFact": "Vũ điệu cồng chiêng trở thành một trào lưu nhảy phổ biến tại Việt Nam.",
+"options": ["Đông Nhi", "Tóc Tiên", "Hồ Ngọc Hà", "Thu Minh"]
+},
+{
+"id": "cb-vn-29",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nam diễn viên thủ vai Hải trong phim Bố già?",
+"answer": "Trấn Thành",
+"clues": ["Anh vừa là diễn viên vừa là người dẫn chương trình.", "Anh từng tham gia nhiều bộ phim điện ảnh Việt Nam."],
+"funFact": "Bố già phiên bản điện ảnh được phát hành năm 2021.",
+"options": ["Trấn Thành", "Tuấn Trần", "Anh Tú", "Quốc Trường"]
+},
+{
+"id": "cb-vn-30",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào nổi tiếng với bài hát Duyên phận?",
+"answer": "Như Quỳnh",
+"clues": ["Cô là giọng ca nổi tiếng của dòng nhạc trữ tình.", "Cô có phong cách trình diễn dịu dàng và giọng hát ngọt ngào."],
+"funFact": "Duyên phận được sáng tác bởi nhạc sĩ Thái Thịnh.",
+"options": ["Phi Nhung", "Như Quỳnh", "Lệ Quyên", "Cẩm Ly"]
+},
+{
+"id": "cb-vn-31",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào nổi tiếng với ca khúc Tình đơn phương?",
+"answer": "Lam Trường",
+"clues": ["Anh là một trong những ca sĩ nổi bật của nhạc Việt thập niên 1990.", "Anh từng được yêu thích với bài Katy Katy."],
+"funFact": "Anh từng là gương mặt quen thuộc trong chương trình Làn Sóng Xanh.",
+"options": ["Đan Trường", "Lam Trường", "Quang Vinh", "Cẩm Ly"]
+},
+{
+"id": "cb-vn-32",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào đóng vai Thư trong phim Về nhà đi con?",
+"answer": "Bảo Thanh",
+"clues": ["Cô là diễn viên truyền hình được yêu thích ở miền Bắc.", "Cô từng tham gia phim Sống chung với mẹ chồng."],
+"funFact": "Về nhà đi con giành nhiều giải thưởng truyền hình trong nước.",
+"options": ["Phương Oanh", "Lan Phương", "Bảo Thanh", "Quỳnh Nga"]
+},
+{
+"id": "cb-vn-33",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nghệ sĩ nào nổi tiếng với vai Bắc Đẩu trong chương trình Táo quân?",
+"answer": "Công Lý",
+"clues": ["Anh là nghệ sĩ hài và diễn viên sân khấu miền Bắc.", "Nhân vật của anh thường có trang phục nổi bật và lời thoại hài hước."],
+"funFact": "Táo quân là chương trình hài truyền hình quen thuộc mỗi dịp cuối năm.",
+"options": ["Xuân Bắc", "Quang Thắng", "Tự Long", "Công Lý"]
+},
+{
+"id": "cb-vn-34",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào thể hiện ca khúc Tháng tư là lời nói dối của em?",
+"answer": "Hà Anh Tuấn",
+"clues": ["Anh có chất giọng trầm ấm và phong cách lịch lãm.", "Anh nổi tiếng với các đêm nhạc See Sing Share."],
+"funFact": "See Sing Share là dự án âm nhạc trực tuyến được nhiều khán giả yêu thích.",
+"options": ["Hà Anh Tuấn", "Quang Dũng", "Trung Quân", "Vũ."]
+},
+{
+"id": "cb-vn-35",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào nổi tiếng với ca khúc Xin anh đừng?",
+"answer": "Đông Nhi",
+"clues": ["Cô từng là một trong những gương mặt nổi bật của nhạc teen.", "Cô từng kết hợp âm nhạc với vũ đạo sôi động."],
+"funFact": "Cô từng giành giải Nghệ sĩ Đông Nam Á tại MTV EMA.",
+"options": ["Bảo Anh", "Đông Nhi", "Min", "Khởi My"]
+},
+{
+"id": "cb-vn-36",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ai là nữ diễn viên chính trong phim Cô Ba Sài Gòn?",
+"answer": "Ninh Dương Lan Ngọc",
+"clues": ["Cô từng tham gia nhiều phim hài và tâm lý.", "Trong phim, nhân vật của cô gắn liền với áo dài truyền thống."],
+"funFact": "Cô Ba Sài Gòn khai thác vẻ đẹp của áo dài Việt Nam qua nhiều thời kỳ.",
+"options": ["Diễm My 9X", "Ninh Dương Lan Ngọc", "Ngô Thanh Vân", "Midu"]
+},
+{
+"id": "cb-vn-37",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam rapper nào nổi tiếng với ca khúc Bigcityboi?",
+"answer": "Binz",
+"clues": ["Anh có phong cách thời trang cá tính và thường đội mũ.", "Anh từng là huấn luyện viên trong chương trình Rap Việt."],
+"funFact": "Bigcityboi được sản xuất bởi Touliver.",
+"options": ["Đen Vâu", "Karik", "Binz", "Ricky Star"]
+},
+{
+"id": "cb-vn-38",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào nổi tiếng với bài hát Để Mị nói cho mà nghe?",
+"answer": "Hoàng Thùy Linh",
+"clues": ["Cô từng là diễn viên trước khi tập trung phát triển âm nhạc.", "Các MV của cô thường khai thác văn hóa dân gian Việt Nam."],
+"funFact": "MV Để Mị nói cho mà nghe lấy cảm hứng từ tác phẩm Vợ chồng A Phủ.",
+"options": ["Hoàng Thùy Linh", "Bích Phương", "Tóc Tiên", "Hòa Minzy"]
+},
+{
+"id": "cb-vn-39",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam diễn viên nào đóng vai chính trong phim Hai Phượng?",
+"answer": "Không có đáp án đúng trong các lựa chọn",
+"clues": ["Nhân vật chính là một người mẹ đi tìm con.", "Bộ phim có nhiều cảnh hành động và được phát hành năm 2019."],
+"funFact": "Hai Phượng từng được chọn tham gia tranh giải Oscar ở hạng mục phim quốc tế.",
+"options": ["Ngô Thanh Vân", "Trần Thanh Hoa", "Mai Cát Vi", "Không có đáp án đúng trong các lựa chọn"]
+},
+{
+"id": "cb-vn-40",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào nổi tiếng với ca khúc Có chắc yêu là đây?",
+"answer": "Sơn Tùng M-TP",
+"clues": ["Anh có lượng người hâm mộ đông đảo.", "MV của anh thường đạt lượng xem lớn trên YouTube."],
+"funFact": "Ca khúc được phát hành vào năm 2020.",
+"options": ["Erik", "Sơn Tùng M-TP", "Soobin Hoàng Sơn", "Đức Phúc"]
+},
+{
+"id": "cb-vn-41",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào thủ vai bà mẹ trong phim Tháng năm rực rỡ?",
+"answer": "Hồng Ánh",
+"clues": ["Cô là diễn viên có nhiều năm hoạt động trong điện ảnh Việt.", "Cô từng góp mặt trong phim Đời cát."],
+"funFact": "Tháng năm rực rỡ là phiên bản Việt của một bộ phim Hàn Quốc.",
+"options": ["Hồng Ánh", "Mỹ Uyên", "Hồng Đào", "Ngô Thanh Vân"]
+},
+{
+"id": "cb-vn-42",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào nổi tiếng với ca khúc Chạm đáy nỗi đau?",
+"answer": "Erik",
+"clues": ["Anh từng là thành viên nhóm nhạc Monstar.", "Anh có nhiều bản ballad được giới trẻ yêu thích."],
+"funFact": "Ca khúc này được sáng tác bởi nhạc sĩ Mr. Siro.",
+"options": ["JayKii", "Bùi Anh Tuấn", "Erik", "Đức Phúc"]
+},
+{
+"id": "cb-vn-43",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ nghệ sĩ nào nổi tiếng với vai trò MC chương trình Bạn muốn hẹn hò?",
+"answer": "Cát Tường",
+"clues": ["Cô từng là diễn viên sân khấu và truyền hình.", "Cô được nhiều khán giả yêu thích nhờ lối dẫn chuyện gần gũi."],
+"funFact": "Bạn muốn hẹn hò là chương trình truyền hình kết nối những người độc thân.",
+"options": ["Hari Won", "Cát Tường", "Quyền Linh", "Ốc Thanh Vân"]
+},
+{
+"id": "cb-vn-44",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam diễn viên nào nổi tiếng với vai Quỳnh trong phim Quỳnh búp bê?",
+"answer": "Phương Oanh",
+"clues": ["Cô là nữ diễn viên truyền hình miền Bắc.", "Cô từng đóng phim Hương vị tình thân."],
+"funFact": "Quỳnh búp bê là bộ phim truyền hình khai thác những góc khuất xã hội.",
+"options": ["Thu Quỳnh", "Bảo Thanh", "Phương Oanh", "Lan Phương"]
+},
+{
+"id": "cb-vn-45",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Ca sĩ nào thể hiện ca khúc Cơn mưa ngang qua?",
+"answer": "Sơn Tùng M-TP",
+"clues": ["Anh bắt đầu được chú ý từ các bản nhạc đăng tải trên mạng.", "Ca khúc có giai điệu trẻ trung và từng được giới trẻ yêu thích."],
+"funFact": "Cơn mưa ngang qua là một trong những ca khúc đầu tiên giúp anh được biết đến rộng rãi.",
+"options": ["Sơn Tùng M-TP", "Noo Phước Thịnh", "Soobin Hoàng Sơn", "Isaac"]
+},
+{
+"id": "cb-vn-46",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào nổi tiếng với vai diễn trong phim Mùi ngò gai?",
+"answer": "Hồng Ánh",
+"clues": ["Cô là diễn viên có nhiều vai diễn truyền hình và điện ảnh.", "Cô từng nhận nhiều giải thưởng diễn xuất."],
+"funFact": "Mùi ngò gai là bộ phim truyền hình hợp tác giữa Việt Nam và Hàn Quốc.",
+"options": ["Hồng Ánh", "Ngọc Trinh", "Kim Tuyến", "Tăng Thanh Hà"]
+},
+{
+"id": "cb-vn-47",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam nghệ sĩ nào nổi tiếng với vai diễn trong phim Đất phương Nam?",
+"answer": "Hùng Thuận",
+"clues": ["Anh đóng vai một cậu bé phiêu bạt tìm cha.", "Bộ phim lấy bối cảnh miền Tây Nam Bộ."],
+"funFact": "Đất phương Nam được chuyển thể từ tiểu thuyết Đất rừng phương Nam.",
+"options": ["Hùng Thuận", "Cao Minh Đạt", "Quyền Linh", "Trần Lực"]
+},
+{
+"id": "cb-vn-48",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ ca sĩ nào nổi tiếng với bài hát Ước gì?",
+"answer": "Mỹ Tâm",
+"clues": ["Cô là một trong những giọng ca hàng đầu của nhạc Việt.", "Bài hát mang giai điệu ballad nhẹ nhàng về tình yêu."],
+"funFact": "Ước gì là ca khúc gắn liền với tên tuổi của nữ ca sĩ trong nhiều năm.",
+"options": ["Mỹ Tâm", "Hồ Ngọc Hà", "Thu Minh", "Thanh Thảo"]
+},
+{
+"id": "cb-vn-49",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nam ca sĩ nào nổi tiếng với ca khúc Nắm lấy tay anh?",
+"answer": "Tuấn Hưng",
+"clues": ["Anh từng là thành viên nhóm nhạc Quả Dưa Hấu.", "Anh có giọng hát khàn đặc trưng."],
+"funFact": "Anh từng làm huấn luyện viên chương trình Giọng hát Việt.",
+"options": ["Tuấn Hưng", "Đàm Vĩnh Hưng", "Lam Trường", "Quang Dũng"]
+},
+{
+"id": "cb-vn-50",
+"topic": "celebrity",
+"origin": "vn",
+"question": "Nữ diễn viên nào nổi tiếng với vai Cám trong phim Tấm Cám: Chuyện chưa kể?",
+"answer": "Ninh Dương Lan Ngọc",
+"clues": ["Cô là diễn viên nổi tiếng với nhiều vai diễn đa dạng.", "Cô từng tham gia phim Cánh đồng bất tận."],
+"funFact": "Bộ phim Tấm Cám: Chuyện chưa kể được đạo diễn bởi Ngô Thanh Vân.",
+"options": ["Jun Vũ", "Ninh Dương Lan Ngọc", "Hạ Vi", "Midu"]
+}
+]

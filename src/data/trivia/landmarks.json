@@ -1,0 +1,502 @@
+[
+  {
+    "id": "lm-vn-1",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào ở Đà Nẵng có hình dáng giống một con rồng khổng lồ?",
+    "answer": "Cầu Rồng",
+    "clues": ["Công trình bắc qua sông Hàn.", "Cuối tuần thường có màn trình diễn phun lửa và phun nước."],
+    "funFact": "Cầu Rồng được khánh thành năm 2013.",
+    "options": ["Cầu Trần Thị Lý", "Cầu Rồng", "Cầu Sông Hàn", "Cầu Thuận Phước"]
+  },
+  {
+    "id": "lm-vn-2",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn tháp nổi tiếng nào nằm giữa lòng hồ Gươm ở Hà Nội?",
+    "answer": "Tháp Rùa",
+    "clues": ["Công trình nằm trên một hòn đảo nhỏ.", "Đây là biểu tượng quen thuộc của thủ đô."],
+    "funFact": "Tháp Rùa nằm trên gò đất giữa hồ Hoàn Kiếm.",
+    "options": ["Tháp Rùa", "Chùa Một Cột", "Tháp Bút", "Cột cờ Hà Nội"]
+  },
+  {
+    "id": "lm-vn-3",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi chùa nào ở Hà Nội nổi tiếng với kiến trúc chỉ có một cột đá?",
+    "answer": "Chùa Một Cột",
+    "clues": ["Công trình có lịch sử từ thời nhà Lý.", "Ngôi chùa được xây dựng trên một trụ đá giữa hồ nhỏ."],
+    "funFact": "Chùa Một Cột còn được gọi là Liên Hoa Đài.",
+    "options": ["Chùa Trấn Quốc", "Chùa Hương", "Chùa Một Cột", "Chùa Bái Đính"]
+  },
+  {
+    "id": "lm-vn-4",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào ở TP.HCM có kiến trúc giống một bông sen đang nở?",
+    "answer": "Tháp Bitexco",
+    "clues": ["Đây từng là một trong những tòa nhà cao nhất thành phố.", "Trên đỉnh có sân đỗ trực thăng nhô ra ngoài."],
+    "funFact": "Thiết kế tòa nhà lấy cảm hứng từ hình ảnh búp sen.",
+    "options": ["Landmark 81", "Tháp Bitexco", "Dinh Độc Lập", "Tòa nhà Saigon Centre"]
+  },
+  {
+    "id": "lm-vn-5",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Tòa nhà cao tầng nổi tiếng nào là biểu tượng hiện đại của TP.HCM?",
+    "answer": "Landmark 81",
+    "clues": ["Công trình nằm bên bờ sông Sài Gòn.", "Tên gọi gắn với số tầng của tòa nhà."],
+    "funFact": "Landmark 81 từng là tòa nhà cao nhất Việt Nam.",
+    "options": ["Tháp Bitexco", "Lotte Center", "Landmark 81", "Keangnam Landmark 72"]
+  },
+  {
+    "id": "lm-vn-6",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào ở Đà Nẵng nổi bật với hình ảnh hai bàn tay khổng lồ nâng đỡ?",
+    "answer": "Cầu Vàng",
+    "clues": ["Công trình nằm trên một khu du lịch ở Bà Nà Hills.", "Hai bàn tay đá là điểm nhận diện đặc biệt."],
+    "funFact": "Cây cầu trở thành điểm check-in nổi tiếng trên nhiều tạp chí quốc tế.",
+    "options": ["Cầu Vàng", "Cầu Rồng", "Cầu Nhật Tân", "Cầu Tình Yêu"]
+  },
+  {
+    "id": "lm-vn-7",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi nhà cổ nào ở Hội An nổi tiếng với kiến trúc kết hợp Việt, Nhật và Trung Hoa?",
+    "answer": "Nhà cổ Tấn Ký",
+    "clues": ["Công trình nằm trên đường Nguyễn Thái Học.", "Đây là một trong những ngôi nhà cổ nổi tiếng nhất phố Hội."],
+    "funFact": "Ngôi nhà đã có lịch sử hơn 200 năm.",
+    "options": ["Nhà cổ Phùng Hưng", "Nhà cổ Tấn Ký", "Nhà cổ Đức An", "Nhà cổ Quân Thắng"]
+  },
+  {
+    "id": "lm-vn-8",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Di tích nào ở Huế từng là nơi sinh sống và làm việc của các vị vua triều Nguyễn?",
+    "answer": "Đại Nội Huế",
+    "clues": ["Công trình nằm bên bờ sông Hương.", "Nơi đây có Ngọ Môn và điện Thái Hòa."],
+    "funFact": "Đại Nội Huế thuộc Quần thể di tích Cố đô Huế được UNESCO công nhận.",
+    "options": ["Đại Nội Huế", "Lăng Khải Định", "Chùa Thiên Mụ", "Lăng Tự Đức"]
+  },
+  {
+    "id": "lm-vn-9",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi chùa nào ở Huế nổi tiếng với tòa tháp bảy tầng bên sông Hương?",
+    "answer": "Chùa Thiên Mụ",
+    "clues": ["Ngôi chùa nằm trên đồi Hà Khê.", "Tháp nổi tiếng tại đây mang tên Phước Duyên."],
+    "funFact": "Chùa được xây dựng từ năm 1601.",
+    "options": ["Chùa Từ Đàm", "Chùa Bái Đính", "Chùa Thiên Mụ", "Chùa Linh Ứng"]
+  },
+  {
+    "id": "lm-vn-10",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Tòa tháp nào ở Bình Định là dấu tích kiến trúc của người Chăm cổ?",
+    "answer": "Tháp Đôi",
+    "clues": ["Công trình nằm tại thành phố Quy Nhơn.", "Hai ngọn tháp gạch đứng cạnh nhau."],
+    "funFact": "Tháp Đôi được xây dựng theo phong cách kiến trúc Chăm Pa.",
+    "options": ["Tháp Bà Ponagar", "Tháp Đôi", "Tháp Chăm Phú Diên", "Tháp Nhạn"]
+  },
+  {
+    "id": "lm-vn-11",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn tháp cổ nào là biểu tượng nổi tiếng của thành phố Nha Trang?",
+    "answer": "Tháp Bà Ponagar",
+    "clues": ["Công trình thờ nữ thần gắn với văn hóa Chăm.", "Di tích nằm trên một ngọn đồi gần cửa sông Cái."],
+    "funFact": "Lễ hội Tháp Bà Ponagar là một lễ hội văn hóa lớn tại Khánh Hòa.",
+    "options": ["Tháp Bà Ponagar", "Tháp Đôi", "Tháp Nhạn", "Tháp Po Klong Garai"]
+  },
+  {
+    "id": "lm-vn-12",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn tháp nào ở Phú Yên được xây dựng trên đỉnh núi Nhạn?",
+    "answer": "Tháp Nhạn",
+    "clues": ["Công trình thuộc kiến trúc Chăm Pa.", "Di tích nằm giữa thành phố Tuy Hòa."],
+    "funFact": "Tháp Nhạn là một biểu tượng du lịch nổi bật của Phú Yên.",
+    "options": ["Tháp Nhạn", "Tháp Đôi", "Tháp Bà Ponagar", "Tháp Po Sah Inu"]
+  },
+  {
+    "id": "lm-vn-13",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào ở Quảng Ninh được xem là biểu tượng du lịch của vùng đất mỏ?",
+    "answer": "Bảo tàng Quảng Ninh",
+    "clues": ["Mặt ngoài công trình được phủ kính đen.", "Tòa nhà nằm bên bờ vịnh Hạ Long."],
+    "funFact": "Thiết kế công trình lấy cảm hứng từ hình ảnh than đá.",
+    "options": ["Cung Cá Heo", "Bảo tàng Quảng Ninh", "Cầu Bãi Cháy", "Chùa Ba Vàng"]
+  },
+  {
+    "id": "lm-vn-14",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào nối hai bờ sông Hàn và có thể quay để tàu thuyền đi qua?",
+    "answer": "Cầu Sông Hàn",
+    "clues": ["Công trình nằm tại trung tâm Đà Nẵng.", "Đây là cây cầu quay nổi tiếng của Việt Nam."],
+    "funFact": "Cầu được khánh thành năm 2000.",
+    "options": ["Cầu Rồng", "Cầu Sông Hàn", "Cầu Thuận Phước", "Cầu Trần Thị Lý"]
+  },
+  {
+    "id": "lm-vn-15",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào ở Hà Nội là nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập?",
+    "answer": "Quảng trường Ba Đình",
+    "clues": ["Địa điểm nằm trước Lăng Chủ tịch Hồ Chí Minh.", "Đây là nơi diễn ra nhiều sự kiện trọng đại của đất nước."],
+    "funFact": "Ngày 2 tháng 9 năm 1945, Tuyên ngôn Độc lập được đọc tại đây.",
+    "options": ["Quảng trường Ba Đình", "Quảng trường Đông Kinh Nghĩa Thục", "Quảng trường Cách mạng Tháng Tám", "Quảng trường Lâm Viên"]
+  },
+  {
+    "id": "lm-vn-16",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào tại Hà Nội là nơi an nghỉ của Chủ tịch Hồ Chí Minh?",
+    "answer": "Lăng Chủ tịch Hồ Chí Minh",
+    "clues": ["Công trình nằm tại quảng trường lịch sử ở thủ đô.", "Nơi đây thường có nghi lễ thượng cờ và hạ cờ."],
+    "funFact": "Lăng được khánh thành vào năm 1975.",
+    "options": ["Phủ Chủ tịch", "Lăng Chủ tịch Hồ Chí Minh", "Nhà sàn Bác Hồ", "Bảo tàng Hồ Chí Minh"]
+  },
+  {
+    "id": "lm-vn-17",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Nhà hát nào ở Hà Nội nổi bật với kiến trúc mang phong cách Pháp?",
+    "answer": "Nhà hát Lớn Hà Nội",
+    "clues": ["Công trình nằm gần hồ Hoàn Kiếm.", "Đây là địa điểm biểu diễn nghệ thuật và tổ chức sự kiện lớn."],
+    "funFact": "Nhà hát được hoàn thành vào năm 1911.",
+    "options": ["Nhà hát Tuổi Trẻ", "Nhà hát Lớn Hà Nội", "Nhà hát Múa rối Thăng Long", "Cung Văn hóa Hữu nghị Việt Xô"]
+  },
+  {
+    "id": "lm-vn-18",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nổi tiếng nào ở Hải Phòng được xem là biểu tượng giao thông của thành phố?",
+    "answer": "Cầu Bính",
+    "clues": ["Cây cầu bắc qua sông Cấm.", "Công trình nối khu vực trung tâm thành phố với huyện Thủy Nguyên trước đây."],
+    "funFact": "Cầu Bính được khánh thành năm 2005.",
+    "options": ["Cầu Bính", "Cầu Rào", "Cầu Hoàng Văn Thụ", "Cầu Kiền"]
+  },
+  {
+    "id": "lm-vn-19",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Nhà hát nổi tiếng nào ở Hải Phòng nằm tại quảng trường trung tâm thành phố?",
+    "answer": "Nhà hát thành phố Hải Phòng",
+    "clues": ["Công trình có kiến trúc kiểu Pháp.", "Đây là địa điểm văn hóa lâu đời tại thành phố cảng."],
+    "funFact": "Nhà hát được xây dựng vào đầu thế kỷ XX.",
+    "options": ["Nhà hát thành phố Hải Phòng", "Nhà hát Lớn Hà Nội", "Nhà hát Trưng Vương", "Nhà hát Thành phố Hồ Chí Minh"]
+  },
+  {
+    "id": "lm-vn-20",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn hải đăng nào ở Hải Phòng được xem là một trong những ngọn hải đăng cổ của Việt Nam?",
+    "answer": "Hải đăng Hòn Dấu",
+    "clues": ["Công trình nằm trên một hòn đảo gần Đồ Sơn.", "Ngọn đèn giúp tàu thuyền định hướng trên biển."],
+    "funFact": "Hòn Dấu còn được gọi là đảo Dấu.",
+    "options": ["Hải đăng Hòn Dấu", "Hải đăng Kê Gà", "Hải đăng Vũng Tàu", "Hải đăng Đại Lãnh"]
+  },
+  {
+    "id": "lm-vn-21",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình kiến trúc nào ở Đà Lạt có hình dáng giống một bông hoa dã quỳ?",
+    "answer": "Quảng trường Lâm Viên",
+    "clues": ["Công trình nằm cạnh hồ Xuân Hương.", "Nơi đây có một khối kiến trúc lớn mô phỏng loài hoa đặc trưng của Tây Nguyên."],
+    "funFact": "Công trình còn có một khối kiến trúc mô phỏng nụ hoa atisô.",
+    "options": ["Ga Đà Lạt", "Quảng trường Lâm Viên", "Nhà thờ Con Gà", "Dinh Bảo Đại"]
+  },
+  {
+    "id": "lm-vn-22",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Nhà ga nào ở Đà Lạt nổi tiếng với kiến trúc mái hình răng cưa?",
+    "answer": "Ga Đà Lạt",
+    "clues": ["Công trình có phong cách kiến trúc Art Deco.", "Nhà ga gắn với tuyến đường sắt cổ nối Đà Lạt và Tháp Chàm."],
+    "funFact": "Ga Đà Lạt được xây dựng vào thập niên 1930.",
+    "options": ["Ga Đà Lạt", "Ga Hải Phòng", "Ga Huế", "Ga Sài Gòn"]
+  },
+  {
+    "id": "lm-vn-23",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi nhà thờ nào ở Đà Lạt có hình ảnh một con gà trên đỉnh tháp chuông?",
+    "answer": "Nhà thờ Con Gà",
+    "clues": ["Công trình mang kiến trúc Gothic.", "Đây là một trong những nhà thờ nổi tiếng nhất thành phố ngàn hoa."],
+    "funFact": "Tên chính thức của công trình là Nhà thờ Chính tòa Đà Lạt.",
+    "options": ["Nhà thờ Domaine de Marie", "Nhà thờ Con Gà", "Nhà thờ Đức Bà", "Nhà thờ Tân Định"]
+  },
+  {
+    "id": "lm-vn-24",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào ở TP.HCM nổi bật với hai tòa tháp chuông cao và mặt tiền bằng gạch đỏ?",
+    "answer": "Nhà thờ Đức Bà",
+    "clues": ["Công trình nằm tại trung tâm thành phố.", "Tên gọi đầy đủ gắn với Đức Mẹ Vô Nhiễm Nguyên Tội."],
+    "funFact": "Vật liệu xây dựng của nhà thờ phần lớn được nhập từ Pháp.",
+    "options": ["Nhà thờ Tân Định", "Nhà thờ Đức Bà", "Nhà thờ Cha Tam", "Nhà thờ Hạnh Thông Tây"]
+  },
+  {
+    "id": "lm-vn-25",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi chợ nào ở TP.HCM có kiến trúc cổ với tháp đồng hồ bốn mặt?",
+    "answer": "Chợ Bến Thành",
+    "clues": ["Công trình nằm gần công viên 23 tháng 9.", "Đây là địa điểm mua sắm và tham quan nổi tiếng."],
+    "funFact": "Tháp đồng hồ ở cổng chính là hình ảnh nhận diện quen thuộc của khu chợ.",
+    "options": ["Chợ Bình Tây", "Chợ Tân Định", "Chợ Bến Thành", "Chợ An Đông"]
+  },
+  {
+    "id": "lm-vn-26",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Tòa nhà lịch sử nào ở TP.HCM từng là nơi làm việc của chính quyền Việt Nam Cộng hòa?",
+    "answer": "Dinh Độc Lập",
+    "clues": ["Công trình có tên gọi khác là Dinh Thống Nhất.", "Đây là nơi gắn với sự kiện lịch sử ngày 30 tháng 4 năm 1975."],
+    "funFact": "Công trình hiện nay được xây dựng theo thiết kế của kiến trúc sư Ngô Viết Thụ.",
+    "options": ["Dinh Độc Lập", "Bưu điện Trung tâm", "Bảo tàng Thành phố", "Dinh Gia Long"]
+  },
+  {
+    "id": "lm-vn-27",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Công trình nào ở TP.HCM nổi tiếng với những mái vòm và cửa sổ kiểu châu Âu?",
+    "answer": "Bưu điện Trung tâm Sài Gòn",
+    "clues": ["Công trình nằm gần nhà thờ Đức Bà.", "Bên trong có một không gian rộng với những quầy gửi thư."],
+    "funFact": "Công trình được xây dựng vào cuối thế kỷ XIX.",
+    "options": ["Bưu điện Trung tâm Sài Gòn", "Chợ Bến Thành", "Nhà hát Thành phố", "Dinh Độc Lập"]
+  },
+  {
+    "id": "lm-vn-28",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào ở Hội An có mái che và gắn liền với cộng đồng người Nhật xưa?",
+    "answer": "Chùa Cầu",
+    "clues": ["Công trình nằm trong khu phố cổ.", "Cây cầu có một ngôi miếu nhỏ ở giữa."],
+    "funFact": "Chùa Cầu còn được gọi là cầu Nhật Bản.",
+    "options": ["Cầu Cửa Đại", "Chùa Cầu", "Cầu An Hội", "Cầu Trường Tiền"]
+  },
+  {
+    "id": "lm-vn-29",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào bắc qua sông Hương và là biểu tượng của thành phố Huế?",
+    "answer": "Cầu Trường Tiền",
+    "clues": ["Cây cầu có nhiều nhịp thép uốn cong.", "Công trình nằm gần chợ Đông Ba."],
+    "funFact": "Cây cầu từng mang tên cầu Thành Thái.",
+    "options": ["Cầu Trường Tiền", "Cầu Rồng", "Cầu Bính", "Cầu Nhật Tân"]
+  },
+  {
+    "id": "lm-vn-30",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi chùa nào ở Ninh Bình nổi tiếng với quần thể kiến trúc Phật giáo quy mô lớn?",
+    "answer": "Chùa Bái Đính",
+    "clues": ["Công trình nằm trong khu vực gần cố đô Hoa Lư.", "Nơi đây có nhiều tượng Phật và hành lang La Hán."],
+    "funFact": "Quần thể này có một trong những hành lang La Hán dài nổi tiếng tại Việt Nam.",
+    "options": ["Chùa Tam Chúc", "Chùa Bái Đính", "Chùa Hương", "Chùa Yên Tử"]
+  },
+  {
+    "id": "lm-vn-31",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Di tích nào ở Ninh Bình từng là kinh đô của Việt Nam dưới hai triều đại phong kiến?",
+    "answer": "Cố đô Hoa Lư",
+    "clues": ["Nơi đây gắn với vua Đinh Tiên Hoàng và vua Lê Đại Hành.", "Khu di tích nằm giữa vùng núi đá vôi."],
+    "funFact": "Hoa Lư từng là kinh đô vào thế kỷ X.",
+    "options": ["Cố đô Hoa Lư", "Hoàng thành Thăng Long", "Thành nhà Hồ", "Kinh thành Huế"]
+  },
+  {
+    "id": "lm-vn-32",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Di sản nào ở Thanh Hóa nổi tiếng với kiến trúc thành đá độc đáo?",
+    "answer": "Thành nhà Hồ",
+    "clues": ["Công trình được xây dựng vào cuối thế kỷ XIV.", "Các bức tường thành được ghép từ những khối đá lớn."],
+    "funFact": "Di tích được UNESCO công nhận là Di sản văn hóa thế giới năm 2011.",
+    "options": ["Thành nhà Hồ", "Hoàng thành Thăng Long", "Cố đô Hoa Lư", "Kinh thành Huế"]
+  },
+  {
+    "id": "lm-vn-33",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Khu di tích nào ở Hà Nội lưu giữ dấu tích của các triều đại phong kiến Việt Nam?",
+    "answer": "Hoàng thành Thăng Long",
+    "clues": ["Nơi đây từng là trung tâm quyền lực của nhiều triều đại.", "Khu di tích có Đoan Môn và nền điện Kính Thiên."],
+    "funFact": "Khu trung tâm Hoàng thành được UNESCO công nhận năm 2010.",
+    "options": ["Cố đô Hoa Lư", "Hoàng thành Thăng Long", "Thành nhà Hồ", "Văn Miếu Quốc Tử Giám"]
+  },
+  {
+    "id": "lm-vn-34",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Di tích nào ở Hà Nội được xem là trường đại học đầu tiên của Việt Nam?",
+    "answer": "Văn Miếu - Quốc Tử Giám",
+    "clues": ["Nơi đây thờ Khổng Tử và các bậc hiền tài.", "Khu di tích có nhiều bia đá đặt trên lưng rùa."],
+    "funFact": "Quốc Tử Giám được thành lập vào năm 1076.",
+    "options": ["Văn Miếu - Quốc Tử Giám", "Chùa Trấn Quốc", "Hoàng thành Thăng Long", "Đền Ngọc Sơn"]
+  },
+  {
+    "id": "lm-vn-35",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi đền nào ở Hà Nội nằm trên một hòn đảo nhỏ giữa hồ Hoàn Kiếm?",
+    "answer": "Đền Ngọc Sơn",
+    "clues": ["Công trình có lối vào qua cầu Thê Húc màu đỏ.", "Đền gắn với tín ngưỡng thờ Trần Hưng Đạo và Văn Xương Đế Quân."],
+    "funFact": "Cầu Thê Húc có nghĩa là nơi đón ánh sáng ban mai.",
+    "options": ["Đền Ngọc Sơn", "Đền Quán Thánh", "Đền Bạch Mã", "Đền Voi Phục"]
+  },
+  {
+    "id": "lm-vn-36",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngôi chùa nào ở Hà Nội được biết đến là một trong những ngôi chùa cổ nhất Việt Nam?",
+    "answer": "Chùa Trấn Quốc",
+    "clues": ["Công trình nằm trên một bán đảo nhỏ của hồ Tây.", "Ngôi chùa có tòa bảo tháp nhiều tầng nổi bật."],
+    "funFact": "Chùa có lịch sử hình thành từ thế kỷ VI.",
+    "options": ["Chùa Trấn Quốc", "Chùa Một Cột", "Chùa Hương", "Chùa Tây Phương"]
+  },
+  {
+    "id": "lm-vn-37",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn núi nào ở Quảng Ninh nổi tiếng với ngôi chùa gắn liền với Phật hoàng Trần Nhân Tông?",
+    "answer": "Núi Yên Tử",
+    "clues": ["Đây là trung tâm quan trọng của Thiền phái Trúc Lâm.", "Du khách thường đi cáp treo để lên khu vực chùa Đồng."],
+    "funFact": "Phật hoàng Trần Nhân Tông sáng lập Thiền phái Trúc Lâm.",
+    "options": ["Núi Bà Đen", "Núi Yên Tử", "Núi Chứa Chan", "Núi Sam"]
+  },
+  {
+    "id": "lm-vn-38",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Ngọn núi nào ở Tây Ninh có tượng Phật Bà Tây Bổ Đà Sơn nổi tiếng?",
+    "answer": "Núi Bà Đen",
+    "clues": ["Đây là ngọn núi cao nổi bật ở khu vực Nam Bộ.", "Khu du lịch có hệ thống cáp treo đưa du khách lên đỉnh."],
+    "funFact": "Ngọn núi cao khoảng 986 mét so với mực nước biển.",
+    "options": ["Núi Bà Đen", "Núi Cấm", "Núi Sam", "Núi Langbiang"]
+  },
+  {
+    "id": "lm-vn-39",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Tượng đài nào ở Vũng Tàu có hình ảnh Chúa dang rộng hai tay trên đỉnh núi?",
+    "answer": "Tượng Chúa Kitô Vua",
+    "clues": ["Công trình nằm trên núi Nhỏ.", "Du khách phải leo nhiều bậc thang để đến chân tượng."],
+    "funFact": "Bức tượng có sải tay rộng khoảng 18,4 mét.",
+    "options": ["Tượng Chúa Kitô Vua", "Tượng Phật Bà Quan Âm", "Tượng đài Trần Hưng Đạo", "Tượng đài Chiến thắng"]
+  },
+  {
+    "id": "lm-vn-40",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Tượng Phật Bà Quan Âm nổi tiếng tại Đà Nẵng nằm ở ngôi chùa nào?",
+    "answer": "Chùa Linh Ứng Bãi Bụt",
+    "clues": ["Công trình nằm trên bán đảo Sơn Trà.", "Tượng Phật hướng ra biển và có chiều cao nổi bật."],
+    "funFact": "Tượng Quan Âm tại đây cao khoảng 67 mét.",
+    "options": ["Chùa Linh Ứng Bãi Bụt", "Chùa Thiên Mụ", "Chùa Bái Đính", "Chùa Tam Chúc"]
+  },
+  {
+    "id": "lm-vn-41",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Khu du lịch nào ở Quảng Bình nổi tiếng với hang động có sông ngầm và thạch nhũ kỳ ảo?",
+    "answer": "Động Phong Nha",
+    "clues": ["Địa điểm nằm trong Vườn quốc gia Phong Nha - Kẻ Bàng.", "Du khách thường đi thuyền trên sông Son để tham quan."],
+    "funFact": "Động có hệ thống sông ngầm và nhiều khối thạch nhũ độc đáo.",
+    "options": ["Động Thiên Đường", "Động Phong Nha", "Hang Sơn Đoòng", "Tam Cốc"]
+  },
+  {
+    "id": "lm-vn-42",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Hang động nào ở Quảng Bình được biết đến là một trong những hang động tự nhiên lớn nhất thế giới?",
+    "answer": "Hang Sơn Đoòng",
+    "clues": ["Hang nằm trong Vườn quốc gia Phong Nha - Kẻ Bàng.", "Bên trong có rừng cây và những hố sụt khổng lồ."],
+    "funFact": "Hang được một người dân địa phương phát hiện vào năm 1991.",
+    "options": ["Hang Én", "Động Phong Nha", "Hang Sơn Đoòng", "Động Thiên Đường"]
+  },
+  {
+    "id": "lm-vn-43",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Khu du lịch nào ở Ninh Bình được mệnh danh là Vịnh Hạ Long trên cạn?",
+    "answer": "Tràng An",
+    "clues": ["Du khách thường ngồi thuyền đi qua các hang động.", "Khu vực có cảnh quan núi đá vôi và dòng sông uốn lượn."],
+    "funFact": "Quần thể danh thắng Tràng An được UNESCO công nhận là Di sản thế giới hỗn hợp.",
+    "options": ["Tam Cốc", "Tràng An", "Đầm Vân Long", "Hồ Ba Bể"]
+  },
+  {
+    "id": "lm-vn-44",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Vịnh biển nào ở Quảng Ninh nổi tiếng với hàng nghìn hòn đảo đá vôi?",
+    "answer": "Vịnh Hạ Long",
+    "clues": ["Địa danh từng nhiều lần xuất hiện trong danh sách kỳ quan thiên nhiên nổi tiếng.", "Nơi đây có các đảo đá mang hình dáng độc đáo."],
+    "funFact": "Vịnh được UNESCO công nhận là Di sản thiên nhiên thế giới.",
+    "options": ["Vịnh Vân Phong", "Vịnh Hạ Long", "Vịnh Lan Hạ", "Vịnh Nha Trang"]
+  },
+  {
+    "id": "lm-vn-45",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Hòn đảo nào ở Kiên Giang nổi tiếng với những bãi biển đẹp và nước biển trong xanh?",
+    "answer": "Phú Quốc",
+    "clues": ["Địa danh được mệnh danh là đảo ngọc.", "Nơi đây có Bãi Sao và nhiều khu nghỉ dưỡng ven biển."],
+    "funFact": "Phú Quốc là hòn đảo lớn nhất Việt Nam.",
+    "options": ["Côn Đảo", "Phú Quốc", "Lý Sơn", "Cát Bà"]
+  },
+  {
+    "id": "lm-vn-46",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Quần đảo nào ở Bà Rịa - Vũng Tàu nổi tiếng với thiên nhiên hoang sơ và lịch sử nhà tù?",
+    "answer": "Côn Đảo",
+    "clues": ["Nơi đây từng là địa điểm giam giữ nhiều chiến sĩ cách mạng.", "Địa danh có nghĩa trang Hàng Dương nổi tiếng."],
+    "funFact": "Côn Đảo hiện là điểm đến du lịch sinh thái và lịch sử.",
+    "options": ["Côn Đảo", "Phú Quốc", "Cát Bà", "Nam Du"]
+  },
+  {
+    "id": "lm-vn-47",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Hòn đảo nào ở Quảng Ngãi nổi tiếng với cổng Tò Vò được tạo thành từ đá núi lửa?",
+    "answer": "Đảo Lý Sơn",
+    "clues": ["Địa danh gắn liền với nghề trồng tỏi.", "Nơi đây có những miệng núi lửa đã tắt và bãi biển đẹp."],
+    "funFact": "Lý Sơn được hình thành từ hoạt động núi lửa cách đây hàng triệu năm.",
+    "options": ["Đảo Lý Sơn", "Đảo Cát Bà", "Đảo Bình Ba", "Đảo Phú Quý"]
+  },
+  {
+    "id": "lm-vn-48",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cánh đồng hoa nào ở Mộc Châu nổi tiếng với sắc trắng tinh khôi vào mùa đông?",
+    "answer": "Đồi chè trái tim",
+    "clues": ["Địa điểm nổi bật với những luống cây xanh được tạo hình đẹp mắt.", "Du khách thường chụp ảnh giữa những hàng chè uốn cong."],
+    "funFact": "Mộc Châu là vùng trồng chè nổi tiếng của tỉnh Sơn La.",
+    "options": ["Thung lũng Mường Hoa", "Đồi chè trái tim", "Cánh đồng hoa cải Ba Vì", "Đồi cỏ hồng Đà Lạt"]
+  },
+  {
+    "id": "lm-vn-49",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cột cờ nổi tiếng nào nằm trên đỉnh núi Rồng tại Hà Giang?",
+    "answer": "Cột cờ Lũng Cú",
+    "clues": ["Đây là địa danh gắn với cực Bắc của Việt Nam.", "Công trình có lá cờ đỏ sao vàng rộng lớn."],
+    "funFact": "Cột cờ nằm ở huyện Đồng Văn trước khi địa giới hành chính được sắp xếp lại.",
+    "options": ["Cột cờ Hà Nội", "Cột cờ Lũng Cú", "Cột cờ Thủ Ngữ", "Cột cờ Phú Quý"]
+  },
+  {
+    "id": "lm-vn-50",
+    "topic": "landmark",
+    "origin": "vn",
+    "question": "Cây cầu nào ở Hà Nội nổi tiếng với thiết kế dây văng và nhịp cầu rất dài bắc qua sông Hồng?",
+    "answer": "Cầu Nhật Tân",
+    "clues": ["Công trình có năm trụ tháp dây văng lớn.", "Cây cầu kết nối khu vực trung tâm Hà Nội với sân bay quốc tế Nội Bài."],
+    "funFact": "Cầu Nhật Tân còn được gọi là cầu Hữu nghị Việt Nam - Nhật Bản.",
+    "options": ["Cầu Chương Dương", "Cầu Long Biên", "Cầu Nhật Tân", "Cầu Vĩnh Tuy"]
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "mv-vn-1",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về hành trình trở thành ca sĩ của một chàng trai miền Tây?",
+    "answer": "Em và Trịnh",
+    "clues": ["Phim lấy cảm hứng từ cuộc đời một nhạc sĩ nổi tiếng.", "Nhân vật trung tâm là tác giả của Diễm xưa và Nối vòng tay lớn."],
+    "funFact": "Phim tái hiện nhiều mối tình và dấu mốc trong cuộc đời nhạc sĩ Trịnh Công Sơn.",
+    "options": ["Cô Ba Sài Gòn", "Em và Trịnh", "Nhắm mắt thấy mùa hè", "Tháng năm rực rỡ"]
+  },
+  {
+    "id": "mv-vn-2",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim Việt nào xoay quanh cuộc sống của một gia đình làm nghề bán bánh mì?",
+    "answer": "Bánh mì ông Màu",
+    "clues": ["Câu chuyện xoay quanh một gia đình kinh doanh ẩm thực.", "Tên phim gắn với món ăn đường phố quen thuộc của Việt Nam."],
+    "funFact": "Bánh mì là một trong những món ăn Việt Nam được biết đến rộng rãi trên thế giới.",
+    "options": ["Bánh mì ông Màu", "Nhà bà Nữ", "Cua lại vợ bầu", "Gạo nếp gạo tẻ"]
+  },
+  {
+    "id": "mv-vn-3",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về cuộc sống của những người trẻ làm nghề sửa xe?",
+    "answer": "Chàng trai năm ấy",
+    "clues": ["Phim có sự tham gia của Sơn Tùng M-TP.", "Câu chuyện có yếu tố tình bạn và tình yêu."],
+    "funFact": "Đây là một trong những dự án điện ảnh đầu tiên có Sơn Tùng M-TP tham gia diễn xuất.",
+    "options": ["Em chưa 18", "Chàng trai năm ấy", "Siêu sao siêu ngố", "Yêu"]
+  },
+  {
+    "id": "mv-vn-4",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một cô gái bán bánh mì bất ngờ trở thành người nổi tiếng?",
+    "answer": "Cô Ba Sài Gòn",
+    "clues": ["Phim lấy bối cảnh Sài Gòn xưa và nay.", "Trang phục truyền thống của phụ nữ Việt Nam là điểm nhấn quan trọng."],
+    "funFact": "Bộ phim góp phần quảng bá vẻ đẹp của áo dài Việt Nam.",
+    "options": ["Cô Ba Sài Gòn", "Tấm Cám: Chuyện chưa kể", "Thiên mệnh anh hùng", "Mỹ nhân kế"]
+  },
+  {
+    "id": "mv-vn-5",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim hài nào có nhân vật chính là một người đàn ông giả gái để kiếm sống?",
+    "answer": "Lô tô",
+    "clues": ["Phim khai thác cuộc sống của đoàn hát rong.", "Câu chuyện đề cập đến tình thân và sự chấp nhận bản thân."],
+    "funFact": "Phim lấy cảm hứng từ cuộc sống của những người biểu diễn lô tô hội chợ.",
+    "options": ["Để Mai tính", "Lô tô", "Nắng", "Vu quy đại náo"]
+  },
+  {
+    "id": "mv-vn-6",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim Việt nào kể về một chàng trai bất ngờ phát hiện mình có con?",
+    "answer": "Cua lại vợ bầu",
+    "clues": ["Nhân vật nam chính do Trấn Thành thủ vai.", "Câu chuyện bắt đầu từ một tình huống mang thai ngoài dự kiến."],
+    "funFact": "Bộ phim có sự tham gia của Ninh Dương Lan Ngọc.",
+    "options": ["Cua lại vợ bầu", "Bố già", "Tiệc trăng máu", "Siêu sao siêu ngố"]
+  },
+  {
+    "id": "mv-vn-7",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một nhóm bạn nữ cùng nhau thực hiện ước mơ thời trẻ?",
+    "answer": "Tháng năm rực rỡ",
+    "clues": ["Phim có hai dòng thời gian tuổi trẻ và trưởng thành.", "Nhóm bạn thân trong phim có tên là Ngựa Hoang."],
+    "funFact": "Đây là phiên bản Việt hóa từ bộ phim nổi tiếng của Hàn Quốc.",
+    "options": ["Nhắm mắt thấy mùa hè", "Tháng năm rực rỡ", "Em chưa 18", "Yêu"]
+  },
+  {
+    "id": "mv-vn-8",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào xoay quanh một chàng trai trẻ và cô gái Nhật Bản gặp nhau ở vùng núi?",
+    "answer": "Nhắm mắt thấy mùa hè",
+    "clues": ["Phim có bối cảnh đẹp tại vùng núi phía Bắc.", "Câu chuyện có liên quan đến một người cha và một chuyến đi xa."],
+    "funFact": "Phim được quay tại thị trấn Higashikawa thuộc Nhật Bản và một số địa điểm ở Việt Nam.",
+    "options": ["Tôi thấy hoa vàng trên cỏ xanh", "Nhắm mắt thấy mùa hè", "Cô gái đến từ hôm qua", "Yêu"]
+  },
+  {
+    "id": "mv-vn-9",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về tình bạn của hai anh em nhỏ tại một làng quê miền Trung?",
+    "answer": "Tôi thấy hoa vàng trên cỏ xanh",
+    "clues": ["Phim chuyển thể từ tác phẩm văn học của Nguyễn Nhật Ánh.", "Câu chuyện có những cánh đồng, đồng quê và tuổi thơ."],
+    "funFact": "Phim được quay tại tỉnh Phú Yên.",
+    "options": ["Tôi thấy hoa vàng trên cỏ xanh", "Cánh đồng bất tận", "Vừa đi vừa khóc", "Dòng máu anh hùng"]
+  },
+  {
+    "id": "mv-vn-10",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một chàng trai có khả năng nhìn thấy những điều kỳ lạ sau một tai nạn?",
+    "answer": "Siêu trộm",
+    "clues": ["Phim thuộc thể loại hành động pha hài.", "Câu chuyện có sự tham gia của một nhóm người chuyên thực hiện các phi vụ."],
+    "funFact": "Phim có sự tham gia của Suboi trong vai trò diễn viên.",
+    "options": ["Truy sát", "Siêu trộm", "Lật mặt", "Bẫy rồng"]
+  },
+  {
+    "id": "mv-vn-11",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào khai thác cuộc sống của một người mẹ đơn thân cùng cô con gái nhỏ?",
+    "answer": "Nắng",
+    "clues": ["Nhân vật người mẹ có hoàn cảnh đặc biệt.", "Câu chuyện nhấn mạnh tình mẫu tử và sự hy sinh."],
+    "funFact": "Phim có sự tham gia của diễn viên Thu Trang.",
+    "options": ["Nắng", "Hai Phượng", "Mẹ chồng", "Về quê ăn Tết"]
+  },
+  {
+    "id": "mv-vn-12",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một người mẹ quyết tâm tìm lại con gái bị bắt cóc?",
+    "answer": "Hai Phượng",
+    "clues": ["Nhân vật chính là một người phụ nữ từng có quá khứ giang hồ.", "Phim nổi bật với những màn võ thuật và hành động."],
+    "funFact": "Phim từng được phát hành tại thị trường Bắc Mỹ.",
+    "options": ["Lật mặt", "Hai Phượng", "Bẫy rồng", "Dòng máu anh hùng"]
+  },
+  {
+    "id": "mv-vn-13",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào có câu chuyện xoay quanh một gia đình làm nghề bán cá?",
+    "answer": "Nhà bà Nữ",
+    "clues": ["Phim do Trấn Thành đạo diễn.", "Câu chuyện tập trung vào những mâu thuẫn giữa các thế hệ trong gia đình."],
+    "funFact": "Phim lấy cảm hứng từ những câu chuyện đời thường trong các gia đình Việt.",
+    "options": ["Bố già", "Nhà bà Nữ", "Cua lại vợ bầu", "Đôi mắt âm dương"]
+  },
+  {
+    "id": "mv-vn-14",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một người cha nghèo sống cùng con trai tại khu lao động?",
+    "answer": "Bố già",
+    "clues": ["Phim có nhân vật Ba Sang.", "Câu chuyện đề cập đến khoảng cách thế hệ và tình cảm cha con."],
+    "funFact": "Phiên bản điện ảnh được phát triển từ web drama cùng tên.",
+    "options": ["Nhà bà Nữ", "Bố già", "Cua lại vợ bầu", "Em và Trịnh"]
+  },
+  {
+    "id": "mv-vn-15",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một chàng trai nghèo muốn theo đuổi cô gái nhà giàu?",
+    "answer": "Để Mai tính",
+    "clues": ["Phim có nhân vật Hội.", "Câu chuyện kết hợp tình yêu, hài hước và những tình huống trớ trêu."],
+    "funFact": "Nhân vật Hội do Thái Hòa thủ vai được khán giả yêu thích.",
+    "options": ["Để Mai tính", "Em chưa 18", "Yêu", "Chàng trai năm ấy"]
+  },
+  {
+    "id": "mv-vn-16",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim Việt nào kể về một cô gái trẻ làm nghề tiếp thị bia?",
+    "answer": "Quả tim máu",
+    "clues": ["Phim thuộc thể loại kinh dị, tâm lý.", "Đạo diễn của phim là Victor Vũ."],
+    "funFact": "Phim được chuyển thể từ một vở kịch sân khấu cùng tên.",
+    "options": ["Scandal", "Quả tim máu", "Thiên linh cái", "Đoạt hồn"]
+  },
+  {
+    "id": "mv-vn-17",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào xoay quanh một vụ án mạng bí ẩn liên quan đến giới nghệ sĩ?",
+    "answer": "Scandal: Bí mật thảm đỏ",
+    "clues": ["Phim do Victor Vũ đạo diễn.", "Nội dung khai thác mặt tối của giới giải trí."],
+    "funFact": "Phim có sự tham gia của Maya và Trang Nhung.",
+    "options": ["Scandal: Bí mật thảm đỏ", "Quả tim máu", "Tiệc trăng máu", "Đôi mắt âm dương"]
+  },
+  {
+    "id": "mv-vn-18",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một nhóm người tham gia bữa tiệc và cùng chơi trò công khai tin nhắn điện thoại?",
+    "answer": "Tiệc trăng máu",
+    "clues": ["Bộ phim có nhiều diễn viên hài và nghệ sĩ nổi tiếng.", "Một trò chơi tưởng vô hại khiến nhiều bí mật bị phơi bày."],
+    "funFact": "Phim là phiên bản làm lại từ tác phẩm điện ảnh nổi tiếng của Ý.",
+    "options": ["Bố già", "Tiệc trăng máu", "Chị chị em em", "Đôi mắt âm dương"]
+  },
+  {
+    "id": "mv-vn-19",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào khai thác mối quan hệ phức tạp giữa hai người phụ nữ?",
+    "answer": "Chị chị em em",
+    "clues": ["Phim có sự tham gia của Thanh Hằng và Chi Pu.", "Câu chuyện chứa nhiều bí mật và cú lật bất ngờ."],
+    "funFact": "Phim được đạo diễn Kathy Uyên thực hiện.",
+    "options": ["Mẹ chồng", "Chị chị em em", "Gái già lắm chiêu", "Cô Ba Sài Gòn"]
+  },
+  {
+    "id": "mv-vn-20",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về cuộc chiến tranh giành quyền lực trong một gia đình giàu có?",
+    "answer": "Gái già lắm chiêu 3",
+    "clues": ["Phim có bối cảnh một gia đình quyền quý tại Huế.", "Nhân vật chính là một phụ nữ thành đạt trong giới thượng lưu."],
+    "funFact": "Phim gây chú ý nhờ bối cảnh cung đình và trang phục cầu kỳ.",
+    "options": ["Mẹ chồng", "Gái già lắm chiêu 3", "Cô Ba Sài Gòn", "Em và Trịnh"]
+  },
+  {
+    "id": "mv-vn-21",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào lấy bối cảnh một gia đình quý tộc miền Nam thời xưa?",
+    "answer": "Mẹ chồng",
+    "clues": ["Phim có sự tham gia của Thanh Hằng.", "Câu chuyện xoay quanh những quy tắc gia đình và mâu thuẫn mẹ chồng nàng dâu."],
+    "funFact": "Phim tái hiện không gian và phong tục của một gia đình Nam Bộ xưa.",
+    "options": ["Mẹ chồng", "Cô Ba Sài Gòn", "Thiên mệnh anh hùng", "Mỹ nhân kế"]
+  },
+  {
+    "id": "mv-vn-22",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào tái hiện cuộc đời một nữ anh hùng nổi tiếng trong lịch sử Việt Nam?",
+    "answer": "Huyền sử thiên đô",
+    "clues": ["Tác phẩm thuộc dòng phim lịch sử.", "Câu chuyện gắn với thời kỳ đầu của nhà Lý."],
+    "funFact": "Thời kỳ nhà Lý gắn liền với sự kiện dời đô từ Hoa Lư về Thăng Long.",
+    "options": ["Thiên mệnh anh hùng", "Huyền sử thiên đô", "Long thành cầm giả ca", "Tây Sơn hào kiệt"]
+  },
+  {
+    "id": "mv-vn-23",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim cổ trang nào kể về hành trình của một nữ hiệp sĩ tìm lại công lý?",
+    "answer": "Thiên mệnh anh hùng",
+    "clues": ["Phim do Victor Vũ đạo diễn.", "Câu chuyện lấy cảm hứng từ một vụ án lịch sử nổi tiếng."],
+    "funFact": "Phim có sự tham gia của Huỳnh Đông và Midu.",
+    "options": ["Mỹ nhân kế", "Thiên mệnh anh hùng", "Tây Sơn hào kiệt", "Dòng máu anh hùng"]
+  },
+  {
+    "id": "mv-vn-24",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về những nữ sát thủ làm việc tại một tửu điếm thời xưa?",
+    "answer": "Mỹ nhân kế",
+    "clues": ["Phim có sự tham gia của Thanh Hằng và Tăng Thanh Hà.", "Bối cảnh là một quán trọ nằm giữa vùng núi."],
+    "funFact": "Phim kết hợp yếu tố võ thuật cổ trang với hình ảnh 3D.",
+    "options": ["Thiên mệnh anh hùng", "Mỹ nhân kế", "Tấm Cám: Chuyện chưa kể", "Dòng máu anh hùng"]
+  },
+  {
+    "id": "mv-vn-25",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể lại câu chuyện cổ tích về một cô gái hiền lành bị mẹ kế đối xử tàn nhẫn?",
+    "answer": "Tấm Cám: Chuyện chưa kể",
+    "clues": ["Phim có sự tham gia của Ngô Thanh Vân.", "Nhân vật chính phải đối mặt với người em cùng cha khác mẹ."],
+    "funFact": "Phim được xây dựng dựa trên truyện cổ tích quen thuộc của Việt Nam.",
+    "options": ["Mỹ nhân kế", "Tấm Cám: Chuyện chưa kể", "Trạng Tí", "Thiên mệnh anh hùng"]
+  },
+  {
+    "id": "mv-vn-26",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một chàng trai trẻ có tài bắn cung và võ nghệ?",
+    "answer": "Dòng máu anh hùng",
+    "clues": ["Phim lấy bối cảnh thời Pháp thuộc.", "Nhân vật chính tham gia cuộc đấu tranh chống thực dân."],
+    "funFact": "Phim được đánh giá cao nhờ các cảnh hành động võ thuật.",
+    "options": ["Dòng máu anh hùng", "Bẫy rồng", "Truy sát", "Lửa Phật"]
+  },
+  {
+    "id": "mv-vn-27",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một nhóm người tham gia phi vụ cướp ngân hàng?",
+    "answer": "Bẫy rồng",
+    "clues": ["Phim thuộc thể loại hành động.", "Ngô Thanh Vân là một trong những diễn viên chính."],
+    "funFact": "Phim có sự tham gia của Johnny Trí Nguyễn.",
+    "options": ["Lật mặt", "Bẫy rồng", "Dòng máu anh hùng", "Truy sát"]
+  },
+  {
+    "id": "mv-vn-28",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim hài hành động nào xoay quanh một nhóm người chuyên thực hiện các phi vụ nguy hiểm?",
+    "answer": "Lật mặt",
+    "clues": ["Phim do Lý Hải đạo diễn.", "Đây là tên một loạt phim điện ảnh ăn khách của Việt Nam."],
+    "funFact": "Loạt phim này có nhiều phần với câu chuyện và nhân vật khác nhau.",
+    "options": ["Truy sát", "Lật mặt", "Bẫy rồng", "Siêu trộm"]
+  },
+  {
+    "id": "mv-vn-29",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một chàng trai trở về quê và vướng vào những rắc rối tình cảm?",
+    "answer": "Về quê ăn Tết",
+    "clues": ["Phim có sự tham gia của Ngô Thanh Vân.", "Câu chuyện gắn với không khí sum họp ngày cuối năm."],
+    "funFact": "Tết là dịp lễ quan trọng nhất trong văn hóa truyền thống Việt Nam.",
+    "options": ["Về quê ăn Tết", "Vu quy đại náo", "Cua lại vợ bầu", "Siêu sao siêu ngố"]
+  },
+  {
+    "id": "mv-vn-30",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào xoay quanh ba cô gái quyết định tổ chức một đám cưới giả?",
+    "answer": "Vu quy đại náo",
+    "clues": ["Phim có sự tham gia của Ngọc Trinh và Diệu Nhi.", "Nội dung liên quan đến những chuyến đi và chuyện cưới hỏi."],
+    "funFact": "Phim mang màu sắc hài hước và khai thác phong tục cưới hỏi miền Tây.",
+    "options": ["Về quê ăn Tết", "Vu quy đại náo", "Em chưa 18", "Tháng năm rực rỡ"]
+  },
+  {
+    "id": "mv-vn-31",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về chuyện tình giữa một cô gái trẻ và chàng trai hơn cô nhiều tuổi?",
+    "answer": "Em chưa 18",
+    "clues": ["Phim có sự tham gia của Kaity Nguyễn.", "Tình huống bắt đầu từ một lời nói dối về tuổi tác."],
+    "funFact": "Bộ phim từng tạo nên cơn sốt phòng vé Việt Nam năm 2017.",
+    "options": ["Yêu", "Em chưa 18", "Chàng trai năm ấy", "Nhắm mắt thấy mùa hè"]
+  },
+  {
+    "id": "mv-vn-32",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về tình yêu của hai cô gái trẻ?",
+    "answer": "Yêu",
+    "clues": ["Phim có sự tham gia của Chi Pu và Gil Lê.", "Câu chuyện tập trung vào tình cảm và những lựa chọn trong cuộc sống."],
+    "funFact": "Phim được phát hành vào năm 2015.",
+    "options": ["Yêu", "Em chưa 18", "Tháng năm rực rỡ", "Nhắm mắt thấy mùa hè"]
+  },
+  {
+    "id": "mv-vn-33",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào lấy cảm hứng từ những câu chuyện tình yêu của tuổi học trò?",
+    "answer": "Cô gái đến từ hôm qua",
+    "clues": ["Phim chuyển thể từ tác phẩm của Nguyễn Nhật Ánh.", "Nhân vật chính có tên Thư và Việt An."],
+    "funFact": "Phim có sự tham gia của Ngô Kiến Huy và Miu Lê.",
+    "options": ["Nhắm mắt thấy mùa hè", "Cô gái đến từ hôm qua", "Tôi thấy hoa vàng trên cỏ xanh", "Tháng năm rực rỡ"]
+  },
+  {
+    "id": "mv-vn-34",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một chàng trai có tính cách nhút nhát và thích thầm bạn học?",
+    "answer": "Ngày nảy ngày nay",
+    "clues": ["Phim có yếu tố giả tưởng và hài hước.", "Câu chuyện có sự tham gia của Lê Khánh và Ngô Thanh Vân."],
+    "funFact": "Phim ra mắt vào dịp Tết Nguyên đán năm 2015.",
+    "options": ["Ngày nảy ngày nay", "Cô gái đến từ hôm qua", "Yêu", "Chàng trai năm ấy"]
+  },
+  {
+    "id": "mv-vn-35",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một người đàn ông bất ngờ phải sống trong thân phận của một phụ nữ?",
+    "answer": "Hồn papa da con gái",
+    "clues": ["Phim có sự tham gia của Thái Hòa và Kaity Nguyễn.", "Câu chuyện có yếu tố hoán đổi linh hồn giữa cha và con."],
+    "funFact": "Phim được chuyển thể từ một tác phẩm điện ảnh của Hàn Quốc.",
+    "options": ["Hồn papa da con gái", "Siêu sao siêu ngố", "Để Mai tính", "Chàng trai năm ấy"]
+  },
+  {
+    "id": "mv-vn-36",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào xoay quanh một nghệ sĩ nổi tiếng có người anh em sinh đôi?",
+    "answer": "Siêu sao siêu ngố",
+    "clues": ["Trường Giang đảm nhận hai vai trong phim.", "Câu chuyện khai thác sự khác biệt giữa hai anh em."],
+    "funFact": "Phim được phát hành vào dịp Tết năm 2018.",
+    "options": ["Cua lại vợ bầu", "Siêu sao siêu ngố", "Hồn papa da con gái", "Để Mai tính"]
+  },
+  {
+    "id": "mv-vn-37",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một cô gái trở về quê nhà để tìm hiểu bí mật gia đình?",
+    "answer": "Mùa len trâu",
+    "clues": ["Phim lấy bối cảnh vùng sông nước Nam Bộ.", "Câu chuyện gắn với mùa nước nổi và nghề chăn trâu."],
+    "funFact": "Phim được chuyển thể từ truyện ngắn của nhà văn Sơn Nam.",
+    "options": ["Cánh đồng bất tận", "Mùa len trâu", "Đất rừng phương Nam", "Tôi thấy hoa vàng trên cỏ xanh"]
+  },
+  {
+    "id": "mv-vn-38",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về hành trình sinh tồn của những người dân vùng sông nước?",
+    "answer": "Cánh đồng bất tận",
+    "clues": ["Phim chuyển thể từ tác phẩm văn học của Nguyễn Ngọc Tư.", "Câu chuyện xoay quanh một người cha và hai cô con gái."],
+    "funFact": "Bối cảnh phim gắn liền với những cánh đồng và miền sông nước Nam Bộ.",
+    "options": ["Cánh đồng bất tận", "Mùa len trâu", "Đất rừng phương Nam", "Mắt Biếc"]
+  },
+  {
+    "id": "mv-vn-39",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một cậu bé theo chân người thân đi tìm cha tại miền Tây?",
+    "answer": "Đất rừng phương Nam",
+    "clues": ["Tác phẩm lấy cảm hứng từ tiểu thuyết của Đoàn Giỏi.", "Nhân vật chính tên An."],
+    "funFact": "Câu chuyện tái hiện cuộc sống và thiên nhiên vùng Nam Bộ xưa.",
+    "options": ["Mùa len trâu", "Đất rừng phương Nam", "Cánh đồng bất tận", "Tôi thấy hoa vàng trên cỏ xanh"]
+  },
+  {
+    "id": "mv-vn-40",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một người phụ nữ phải đối mặt với những bí ẩn sau khi kết hôn?",
+    "answer": "Đôi mắt âm dương",
+    "clues": ["Phim thuộc thể loại kinh dị pha hài.", "Nhân vật nữ chính do Thu Trang đảm nhận."],
+    "funFact": "Phim được phát hành vào dịp Tết Nguyên đán năm 2020.",
+    "options": ["Đôi mắt âm dương", "Thiên linh cái", "Quả tim máu", "Scandal"]
+  },
+  {
+    "id": "mv-vn-41",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim kinh dị nào lấy cảm hứng từ một vụ án liên quan đến tà thuật?",
+    "answer": "Thiên linh cái",
+    "clues": ["Phim có bối cảnh tại một vùng quê miền Tây.", "Câu chuyện xoay quanh một kẻ lợi dụng niềm tin tâm linh."],
+    "funFact": "Phim khai thác những yếu tố tín ngưỡng dân gian trong không gian làng quê.",
+    "options": ["Quả tim máu", "Thiên linh cái", "Đoạt hồn", "Đôi mắt âm dương"]
+  },
+  {
+    "id": "mv-vn-42",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một cô gái bị linh hồn bí ẩn chiếm giữ cơ thể?",
+    "answer": "Đoạt hồn",
+    "clues": ["Phim do Hàm Trần đạo diễn.", "Câu chuyện xoay quanh một gia đình và hiện tượng tâm linh đáng sợ."],
+    "funFact": "Phim có sự tham gia của Trần Bảo Sơn.",
+    "options": ["Đoạt hồn", "Thiên linh cái", "Quả tim máu", "Lời nguyền huyết ngải"]
+  },
+  {
+    "id": "mv-vn-43",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim kinh dị nào kể về một nhóm sinh viên đi nghiên cứu tại một địa điểm bí ẩn?",
+    "answer": "Lời nguyền huyết ngải",
+    "clues": ["Phim có yếu tố ma thuật và truyền thuyết dân gian.", "Câu chuyện liên quan đến một loại cây có khả năng kỳ lạ."],
+    "funFact": "Phim ra mắt năm 2012 và được đạo diễn Bùi Thạc Chuyên thực hiện.",
+    "options": ["Lời nguyền huyết ngải", "Đoạt hồn", "Thiên linh cái", "Quả tim máu"]
+  },
+  {
+    "id": "mv-vn-44",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào xoay quanh cuộc sống của một người phụ nữ làm nghề mại dâm?",
+    "answer": "Bi, đừng sợ!",
+    "clues": ["Phim khai thác những mối quan hệ gia đình và xã hội phức tạp.", "Đạo diễn của phim là Phan Đăng Di."],
+    "funFact": "Phim từng được trình chiếu tại Liên hoan phim Cannes.",
+    "options": ["Bi, đừng sợ!", "Cánh đồng bất tận", "Mùa len trâu", "Chơi vơi"]
+  },
+  {
+    "id": "mv-vn-45",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim Việt nào kể về những mối quan hệ tình cảm phức tạp giữa các nhân vật sống tại Hà Nội?",
+    "answer": "Chơi vơi",
+    "clues": ["Phim do Bùi Thạc Chuyên đạo diễn.", "Tác phẩm khai thác tình yêu, hôn nhân và sự cô đơn."],
+    "funFact": "Phim từng tham dự Liên hoan phim Venice.",
+    "options": ["Chơi vơi", "Bi, đừng sợ!", "Em và Trịnh", "Mẹ chồng"]
+  },
+  {
+    "id": "mv-vn-46",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một người đàn ông có cuộc sống thay đổi sau khi gặp một cô gái trẻ?",
+    "answer": "Ròm",
+    "clues": ["Nhân vật chính là một cậu bé làm nghề dự đoán số đề.", "Phim lấy bối cảnh khu dân cư lao động tại TP.HCM."],
+    "funFact": "Phim giành giải cao nhất tại Liên hoan phim quốc tế Busan năm 2019.",
+    "options": ["Ròm", "Chơi vơi", "Bi, đừng sợ!", "Cánh đồng bất tận"]
+  },
+  {
+    "id": "mv-vn-47",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về hành trình của một người đàn ông đi tìm lại gia đình sau nhiều năm xa cách?",
+    "answer": "Cha cõng con",
+    "clues": ["Phim có bối cảnh miền núi và vùng sông nước.", "Câu chuyện tập trung vào tình cảm cha con và ước mơ của một đứa trẻ."],
+    "funFact": "Phim được đạo diễn Lương Đình Dũng thực hiện.",
+    "options": ["Cha cõng con", "Bố già", "Nắng", "Nhà bà Nữ"]
+  },
+  {
+    "id": "mv-vn-48",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào kể về một người cha đơn thân nuôi con trai và luôn cố gắng bảo vệ con?",
+    "answer": "Vô diện sát nhân",
+    "clues": ["Phim thuộc thể loại tâm lý kinh dị.", "Câu chuyện liên quan đến những giấc mơ và bí ẩn đáng sợ."],
+    "funFact": "Phim được phát hành tại Việt Nam năm 2022.",
+    "options": ["Vô diện sát nhân", "Đôi mắt âm dương", "Quả tim máu", "Đoạt hồn"]
+  },
+  {
+    "id": "mv-vn-49",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Phim nào khai thác cuộc sống của một người phụ nữ và những bí mật trong quá khứ?",
+    "answer": "Cô dâu đại chiến",
+    "clues": ["Phim thuộc thể loại hài tình cảm.", "Câu chuyện xoay quanh một người đàn ông có nhiều mối quan hệ tình cảm."],
+    "funFact": "Phim do Victor Vũ đạo diễn và từng có nhiều phần tiếp nối.",
+    "options": ["Cô dâu đại chiến", "Gái già lắm chiêu", "Mẹ chồng", "Chị chị em em"]
+  },
+  {
+    "id": "mv-vn-50",
+    "topic": "movie",
+    "origin": "vn",
+    "question": "Bộ phim nào kể về một cô gái miền Tây quyết tâm theo đuổi ước mơ trở thành ca sĩ?",
+    "answer": "Vũ điệu đam mê",
+    "clues": ["Phim khai thác niềm đam mê nghệ thuật của người trẻ.", "Câu chuyện có nhiều yếu tố âm nhạc và vũ đạo."],
+    "funFact": "Những bộ phim về âm nhạc và vũ đạo thường kết hợp yếu tố tình bạn, tình yêu và khát vọng tuổi trẻ.",
+    "options": ["Vũ điệu đam mê", "Chàng trai năm ấy", "Em và Trịnh", "Nhắm mắt thấy mùa hè"]
+  }
+]

@@ -36,8 +36,8 @@ const games = [
   },
   {
     id: 'pixel-reveal',
-    title: 'Pixel Reveal',
-    desc: 'Ảnh nhân vật & địa danh nét dần — đoán sớm ăn điểm cao',
+    title: 'Đố Vui Kiến Thức',
+    desc: 'Hiểu biết về kiến thức — đoán sớm ăn điểm cao',
     icon: <ScanSearch size={32} />,
     color: 'from-sky-400 to-cyan-500',
     path: '/game/pixel-reveal',

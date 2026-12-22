@@ -1,0 +1,502 @@
+[
+  {
+    "id": "sg-vn-1",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào được mệnh danh là Nữ hoàng nhạc Pop Việt Nam?",
+    "answer": "Mỹ Tâm",
+    "clues": ["Cô là một trong những nữ ca sĩ có lượng người hâm mộ đông đảo nhất Việt Nam.", "Ca khúc Ước gì và Họa mi tóc nâu gắn liền với tên tuổi cô."],
+    "funFact": "Mỹ Tâm từng giành giải thưởng Mnet Asian Music Awards.",
+    "options": ["Hồ Ngọc Hà", "Mỹ Tâm", "Đông Nhi", "Thu Minh"]
+  },
+  {
+    "id": "sg-vn-2",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là ca sĩ thể hiện bản hit Lạc trôi?",
+    "answer": "Sơn Tùng M-TP",
+    "clues": ["Nam ca sĩ quê Thái Bình.", "Anh còn nổi tiếng với ca khúc Em của ngày hôm qua."],
+    "funFact": "MV Lạc trôi kết hợp hình ảnh cổ trang với âm nhạc hiện đại.",
+    "options": ["Noo Phước Thịnh", "Đức Phúc", "Sơn Tùng M-TP", "Isaac"]
+  },
+  {
+    "id": "sg-vn-3",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào nổi tiếng với ca khúc Anh cứ đi đi?",
+    "answer": "Hari Won",
+    "clues": ["Cô sinh ra tại Hàn Quốc và hoạt động nghệ thuật ở Việt Nam.", "Cô từng tham gia nhiều chương trình truyền hình giải trí."],
+    "funFact": "Cô từng phát hành nhiều ca khúc tiếng Việt được giới trẻ yêu thích.",
+    "options": ["Hari Won", "Min", "Bảo Anh", "Hương Tràm"]
+  },
+  {
+    "id": "sg-vn-4",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là chủ nhân ca khúc Em gái mưa?",
+    "answer": "Hương Tràm",
+    "clues": ["Nữ ca sĩ từng giành quán quân một cuộc thi âm nhạc.", "Cô có giọng hát nội lực và từng tham gia The Voice."],
+    "funFact": "Em gái mưa từng là một trong những bản hit lớn nhất năm 2017.",
+    "options": ["Hòa Minzy", "Hương Tràm", "Bích Phương", "Văn Mai Hương"]
+  },
+  {
+    "id": "sg-vn-5",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện bài hát Bùa yêu?",
+    "answer": "Bích Phương",
+    "clues": ["Cô nổi tiếng với phong cách âm nhạc trẻ trung, hài hước.", "Một bản hit khác của cô là Đi đu đưa đi."],
+    "funFact": "MV Bùa yêu được phát hành vào dịp Ngày Quốc tế Phụ nữ năm 2018.",
+    "options": ["Min", "Bích Phương", "Hòa Minzy", "Chi Pu"]
+  },
+  {
+    "id": "sg-vn-6",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là nữ ca sĩ thể hiện ca khúc Để Mị nói cho mà nghe?",
+    "answer": "Hoàng Thùy Linh",
+    "clues": ["Cô thường kết hợp âm nhạc hiện đại với chất liệu văn hóa dân gian.", "Cô còn có bản hit See Tình."],
+    "funFact": "MV Để Mị nói cho mà nghe lấy cảm hứng từ tác phẩm văn học Vợ chồng A Phủ.",
+    "options": ["Đông Nhi", "Hoàng Thùy Linh", "Mỹ Tâm", "Hồ Ngọc Hà"]
+  },
+  {
+    "id": "sg-vn-7",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào nổi tiếng với ca khúc Sau tất cả?",
+    "answer": "Erik",
+    "clues": ["Anh từng là thành viên nhóm nhạc nam MONSTAR.", "Anh còn thể hiện ca khúc Ghen cùng Min."],
+    "funFact": "Sau tất cả là một trong những ca khúc giúp anh được khán giả biết đến rộng rãi.",
+    "options": ["Đức Phúc", "Erik", "Noo Phước Thịnh", "Isaac"]
+  },
+  {
+    "id": "sg-vn-8",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là giọng ca thể hiện ca khúc Ánh nắng của anh?",
+    "answer": "Đức Phúc",
+    "clues": ["Anh từng giành ngôi quán quân Giọng hát Việt.", "Anh có giọng hát giàu cảm xúc và thường thể hiện nhạc tình yêu."],
+    "funFact": "Anh từng gây chú ý khi thay đổi ngoại hình sau phẫu thuật thẩm mỹ.",
+    "options": ["Đức Phúc", "Erik", "Quân A.P", "Trịnh Thăng Bình"]
+  },
+  {
+    "id": "sg-vn-9",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện bản hit Có chắc yêu là đây?",
+    "answer": "Sơn Tùng M-TP",
+    "clues": ["Nam ca sĩ có phong cách thời trang cá tính.", "Anh còn có các ca khúc Chạy ngay đi và Muộn rồi mà sao còn."],
+    "funFact": "Ca khúc được phát hành vào năm 2020.",
+    "options": ["Jack", "Sơn Tùng M-TP", "Soobin", "Wowy"]
+  },
+  {
+    "id": "sg-vn-10",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là ca sĩ thể hiện bài hát Đúng cũng thành sai?",
+    "answer": "Mỹ Tâm",
+    "clues": ["Cô có biệt danh Họa mi tóc nâu.", "Cô từng đóng vai chính trong bộ phim Chị trợ lý của anh."],
+    "funFact": "Mỹ Tâm là một trong những ca sĩ Việt Nam có nhiều album phòng thu.",
+    "options": ["Mỹ Tâm", "Thu Minh", "Đông Nhi", "Hồ Ngọc Hà"]
+  },
+  {
+    "id": "sg-vn-11",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với ca khúc Từ hôm nay?",
+    "answer": "Chi Pu",
+    "clues": ["Cô bắt đầu nổi tiếng với vai trò hot girl và diễn viên.", "Cô từng tham gia chương trình Gương mặt thương hiệu."],
+    "funFact": "Từ hôm nay là sản phẩm âm nhạc đánh dấu bước chuyển hướng ca hát của cô.",
+    "options": ["Chi Pu", "Min", "Hương Giang", "Gil Lê"]
+  },
+  {
+    "id": "sg-vn-12",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là nữ ca sĩ thể hiện ca khúc Gửi anh xa nhớ?",
+    "answer": "Bích Phương",
+    "clues": ["Cô từng tham gia Vietnam Idol.", "Âm nhạc của cô thường có giai điệu nhẹ nhàng và bắt tai."],
+    "funFact": "MV Gửi anh xa nhớ có bối cảnh mang màu sắc hoài cổ.",
+    "options": ["Hòa Minzy", "Bích Phương", "Min", "Văn Mai Hương"]
+  },
+  {
+    "id": "sg-vn-13",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào thể hiện ca khúc Phía sau một cô gái?",
+    "answer": "Soobin Hoàng Sơn",
+    "clues": ["Anh từng hoạt động trong nhóm SpaceSpeakers.", "Một ca khúc nổi tiếng khác của anh là Đi để trở về."],
+    "funFact": "Phía sau một cô gái từng tạo nên trào lưu cover rộng rãi trên mạng.",
+    "options": ["Noo Phước Thịnh", "Soobin Hoàng Sơn", "Erik", "Đức Phúc"]
+  },
+  {
+    "id": "sg-vn-14",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là ca sĩ thể hiện bản hit Tháng tư là lời nói dối của em?",
+    "answer": "Hà Anh Tuấn",
+    "clues": ["Anh từng tham gia cuộc thi Sao Mai điểm hẹn.", "Anh nổi tiếng với giọng hát trầm ấm và phong cách lịch lãm."],
+    "funFact": "Anh tổ chức nhiều đêm nhạc mang tên See Sing Share.",
+    "options": ["Hà Anh Tuấn", "Trung Quân Idol", "Quang Vinh", "Đàm Vĩnh Hưng"]
+  },
+  {
+    "id": "sg-vn-15",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với bài hát Một vòng trái đất?",
+    "answer": "Minh Hằng",
+    "clues": ["Cô từng là thành viên nhóm nhạc Pha Lê.", "Cô còn được biết đến với vai trò diễn viên và người dẫn chương trình."],
+    "funFact": "Một vòng trái đất từng là ca khúc song ca rất được yêu thích.",
+    "options": ["Minh Hằng", "Đông Nhi", "Khởi My", "Bảo Thy"]
+  },
+  {
+    "id": "sg-vn-16",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là chủ nhân ca khúc Công chúa bong bóng?",
+    "answer": "Bảo Thy",
+    "clues": ["Cô là một trong những gương mặt nổi bật của nhạc teen Việt Nam.", "Cô từng được yêu thích với những ca khúc sôi động đầu thập niên 2000."],
+    "funFact": "Công chúa bong bóng là ca khúc gắn liền với tuổi thơ của nhiều khán giả.",
+    "options": ["Khởi My", "Bảo Thy", "Minh Hằng", "Đông Nhi"]
+  },
+  {
+    "id": "sg-vn-17",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào thể hiện ca khúc Tình đơn phương?",
+    "answer": "Đan Trường",
+    "clues": ["Anh nổi tiếng từ cuối thập niên 1990.", "Anh có mái tóc hai mái từng trở thành xu hướng thời trang."],
+    "funFact": "Anh từng được khán giả yêu mến qua loạt ca khúc nhạc Hoa lời Việt.",
+    "options": ["Lam Trường", "Đan Trường", "Cẩm Ly", "Quang Vinh"]
+  },
+  {
+    "id": "sg-vn-18",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào nổi tiếng với ca khúc Katy Katy?",
+    "answer": "Lam Trường",
+    "clues": ["Anh là một trong những ca sĩ nam nổi bật của Làn Sóng Xanh.", "Anh còn có bài hát Tình thôi xót xa."],
+    "funFact": "Anh được người hâm mộ gọi thân mật là anh Hai.",
+    "options": ["Đan Trường", "Lam Trường", "Quang Dũng", "Đàm Vĩnh Hưng"]
+  },
+  {
+    "id": "sg-vn-19",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là giọng ca nổi tiếng với ca khúc Người ấy?",
+    "answer": "Trịnh Thăng Bình",
+    "clues": ["Anh vừa sáng tác vừa thể hiện nhiều ca khúc.", "Anh từng tham gia nhóm nhạc La Thăng."],
+    "funFact": "Người ấy là một trong những ca khúc được cover nhiều tại Việt Nam.",
+    "options": ["Trịnh Thăng Bình", "Trung Quân Idol", "Quân A.P", "Bùi Anh Tuấn"]
+  },
+  {
+    "id": "sg-vn-20",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào được biết đến với ca khúc Buồn của anh?",
+    "answer": "K-ICM",
+    "clues": ["Anh nổi tiếng với vai trò nhà sản xuất âm nhạc và chơi nhạc cụ.", "Anh từng kết hợp với Jack trong nhiều sản phẩm."],
+    "funFact": "Anh có khả năng chơi đàn organ từ khi còn nhỏ.",
+    "options": ["K-ICM", "Rhymastic", "SlimV", "OnlyC"]
+  },
+  {
+    "id": "sg-vn-21",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện ca khúc Sóng gió cùng K-ICM?",
+    "answer": "Jack",
+    "clues": ["Anh có tên thật là Trịnh Trần Phương Tuấn.", "Anh còn nổi tiếng với bài Hồng nhan."],
+    "funFact": "Sóng gió từng đạt hàng trăm triệu lượt xem trên YouTube.",
+    "options": ["Jack", "Quân A.P", "Erik", "Đạt G"]
+  },
+  {
+    "id": "sg-vn-22",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào thể hiện ca khúc Rồi người thương cũng hóa người dưng?",
+    "answer": "Hiền Hồ",
+    "clues": ["Cô từng tham gia chương trình Giọng hát Việt.", "Cô có nhiều ca khúc ballad được khán giả yêu thích."],
+    "funFact": "Cô từng giành giải á quân Giọng hát Việt năm 2017.",
+    "options": ["Hương Tràm", "Hiền Hồ", "Bảo Anh", "Văn Mai Hương"]
+  },
+  {
+    "id": "sg-vn-23",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là nữ ca sĩ thể hiện ca khúc Anh muốn em sống sao?",
+    "answer": "Bảo Anh",
+    "clues": ["Cô từng tham gia Giọng hát Việt năm 2012.", "Cô còn nổi tiếng với ca khúc Trái tim em cũng biết đau."],
+    "funFact": "Anh muốn em sống sao là một bản ballad được yêu thích rộng rãi.",
+    "options": ["Bảo Anh", "Hồ Ngọc Hà", "Min", "Hương Giang"]
+  },
+  {
+    "id": "sg-vn-24",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện ca khúc Ghen cùng Erik?",
+    "answer": "Min",
+    "clues": ["Cô từng là thành viên nhóm nhảy St.319.", "Cô còn nổi tiếng với ca khúc Có em chờ."],
+    "funFact": "MV Ghen có sự kết hợp giữa âm nhạc điện tử và hình ảnh trẻ trung.",
+    "options": ["Chi Pu", "Min", "Bích Phương", "Hòa Minzy"]
+  },
+  {
+    "id": "sg-vn-25",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với ca khúc Không thể cùng nhau suốt kiếp?",
+    "answer": "Hòa Minzy",
+    "clues": ["Cô từng giành quán quân Học viện Ngôi sao.", "Cô còn được biết đến qua bài Rời bỏ."],
+    "funFact": "MV Không thể cùng nhau suốt kiếp lấy cảm hứng từ chuyện tình lịch sử của Nam Phương Hoàng hậu.",
+    "options": ["Hòa Minzy", "Đông Nhi", "Bích Phương", "Hiền Hồ"]
+  },
+  {
+    "id": "sg-vn-26",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào nổi tiếng với bài hát Chạm khẽ tim anh một chút thôi?",
+    "answer": "Noo Phước Thịnh",
+    "clues": ["Anh từng là người mẫu ảnh trước khi ca hát.", "Anh từng giành quán quân The Remix."],
+    "funFact": "Anh có lượng người hâm mộ đông đảo với biệt danh Noo's Fan.",
+    "options": ["Noo Phước Thịnh", "Soobin Hoàng Sơn", "Isaac", "Đức Phúc"]
+  },
+  {
+    "id": "sg-vn-27",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào thể hiện ca khúc Bad Boy?",
+    "answer": "Đông Nhi",
+    "clues": ["Cô từng giành giải quán quân The Remix.", "Cô có tên thật là Mai Hồng Ngọc."],
+    "funFact": "Cô là một trong những nữ ca sĩ nổi bật của nhạc trẻ Việt Nam.",
+    "options": ["Đông Nhi", "Min", "Bảo Thy", "Thu Minh"]
+  },
+  {
+    "id": "sg-vn-28",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào được biết đến với ca khúc Đường cong?",
+    "answer": "Thu Minh",
+    "clues": ["Cô có chất giọng cao và kỹ thuật thanh nhạc tốt.", "Cô từng làm huấn luyện viên Giọng hát Việt."],
+    "funFact": "Cô từng đại diện Việt Nam tham gia nhiều chương trình âm nhạc quốc tế.",
+    "options": ["Mỹ Tâm", "Thu Minh", "Hồ Ngọc Hà", "Uyên Linh"]
+  },
+  {
+    "id": "sg-vn-29",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là nữ ca sĩ thể hiện ca khúc Cả một trời thương nhớ?",
+    "answer": "Hồ Ngọc Hà",
+    "clues": ["Cô từng hoạt động trong lĩnh vực người mẫu.", "Cô có phong cách trình diễn quyến rũ và hiện đại."],
+    "funFact": "Cô từng là huấn luyện viên của chương trình The Face Vietnam.",
+    "options": ["Hồ Ngọc Hà", "Thu Minh", "Mỹ Tâm", "Đông Nhi"]
+  },
+  {
+    "id": "sg-vn-30",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với ca khúc Chờ người nơi ấy?",
+    "answer": "Uyên Linh",
+    "clues": ["Cô từng giành quán quân Vietnam Idol năm 2010.", "Cô có chất giọng truyền cảm và giàu nội lực."],
+    "funFact": "Chờ người nơi ấy là ca khúc nhạc phim nổi tiếng.",
+    "options": ["Văn Mai Hương", "Uyên Linh", "Mỹ Tâm", "Hương Tràm"]
+  },
+  {
+    "id": "sg-vn-31",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào được biết đến với bản hit Tình nào không như tình đầu?",
+    "answer": "Trung Quân Idol",
+    "clues": ["Anh có biệt danh là Thánh mưa.", "Anh từng tham gia Vietnam Idol."],
+    "funFact": "Nhiều ca khúc của anh có chủ đề về mưa.",
+    "options": ["Trung Quân Idol", "Hà Anh Tuấn", "Bùi Anh Tuấn", "Quang Vinh"]
+  },
+  {
+    "id": "sg-vn-32",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là ca sĩ thể hiện ca khúc Nơi tình yêu bắt đầu?",
+    "answer": "Bùi Anh Tuấn",
+    "clues": ["Anh từng tham gia Giọng hát Việt.", "Anh sở hữu chất giọng cao và sáng."],
+    "funFact": "Ca khúc này từng được nhiều thí sinh thi hát lựa chọn biểu diễn.",
+    "options": ["Đức Phúc", "Bùi Anh Tuấn", "Trung Quân Idol", "Erik"]
+  },
+  {
+    "id": "sg-vn-33",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào nổi tiếng với bài hát Vợ người ta?",
+    "answer": "Phan Mạnh Quỳnh",
+    "clues": ["Anh vừa sáng tác vừa biểu diễn.", "Anh còn có các ca khúc Có chàng trai viết lên cây và Nhạt."],
+    "funFact": "Vợ người ta từng trở thành hiện tượng âm nhạc trên mạng xã hội.",
+    "options": ["Phan Mạnh Quỳnh", "Đạt G", "OnlyC", "Trịnh Thăng Bình"]
+  },
+  {
+    "id": "sg-vn-34",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là tác giả và ca sĩ thể hiện ca khúc Đi để trở về?",
+    "answer": "Soobin Hoàng Sơn",
+    "clues": ["Bài hát gắn liền với chiến dịch quảng cáo dịp Tết.", "Ca khúc nói về ý nghĩa của những chuyến đi và việc trở về nhà."],
+    "funFact": "Đi để trở về có nhiều phiên bản được phát hành qua các năm.",
+    "options": ["Soobin Hoàng Sơn", "Hà Anh Tuấn", "Phan Mạnh Quỳnh", "Đen"]
+  },
+  {
+    "id": "sg-vn-35",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Rapper nào nổi tiếng với ca khúc Mang tiền về cho mẹ?",
+    "answer": "Đen",
+    "clues": ["Anh có phong cách rap gần gũi với đời sống.", "Một sản phẩm nổi tiếng khác của anh là Bài này chill phết."],
+    "funFact": "Mang tiền về cho mẹ có sự góp giọng của Nguyên Thảo.",
+    "options": ["Binz", "Đen", "Wowy", "Karik"]
+  },
+  {
+    "id": "sg-vn-36",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Rapper nào nổi tiếng với câu hát Bigcityboi?",
+    "answer": "Binz",
+    "clues": ["Anh là thành viên của SpaceSpeakers.", "Anh thường xuất hiện với phong cách thời trang cá tính."],
+    "funFact": "Bigcityboi được phát hành năm 2020 và nhanh chóng trở thành bản hit.",
+    "options": ["Binz", "Đen", "Karik", "Wowy"]
+  },
+  {
+    "id": "sg-vn-37",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Rapper nào từng làm huấn luyện viên chương trình Rap Việt và nổi tiếng với ca khúc Hai thế giới?",
+    "answer": "Karik",
+    "clues": ["Anh từng có những sản phẩm kết hợp với OnlyC.", "Anh có phong cách rap giàu cảm xúc."],
+    "funFact": "Anh từng là một trong những rapper góp phần đưa rap đến gần khán giả đại chúng.",
+    "options": ["Wowy", "Karik", "Binz", "Đen"]
+  },
+  {
+    "id": "sg-vn-38",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Rapper nào được biết đến với phong cách biểu diễn cá tính và ca khúc Khu tao sống?",
+    "answer": "Wowy",
+    "clues": ["Anh từng làm huấn luyện viên Rap Việt.", "Anh được biết đến là một trong những rapper tiên phong của rap Việt."],
+    "funFact": "Anh còn tham gia diễn xuất trong phim điện ảnh Ròm.",
+    "options": ["Wowy", "Karik", "Binz", "Suboi"]
+  },
+  {
+    "id": "sg-vn-39",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ rapper nào được mệnh danh là nữ hoàng hip-hop Việt Nam?",
+    "answer": "Suboi",
+    "clues": ["Cô từng biểu diễn tại một sự kiện quốc tế có Tổng thống Mỹ tham dự.", "Cô có nhiều sản phẩm rap bằng cả tiếng Việt và tiếng Anh."],
+    "funFact": "Cô từng xuất hiện trong chương trình 60 Minutes của Mỹ.",
+    "options": ["Tlinh", "Suboi", "Lona", "MCK"]
+  },
+  {
+    "id": "sg-vn-40",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với ca khúc Một cú lừa?",
+    "answer": "Bích Phương",
+    "clues": ["Cô từng gây chú ý với phong cách MV hài hước.", "Cô có các ca khúc Đi đu đưa đi và Bao giờ lấy chồng."],
+    "funFact": "Một cú lừa thuộc album Tâm trạng tan hơi chậm một chút.",
+    "options": ["Bích Phương", "Min", "Chi Pu", "Hòa Minzy"]
+  },
+  {
+    "id": "sg-vn-41",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện bài hát Cô đơn trên sofa?",
+    "answer": "Hồ Ngọc Hà",
+    "clues": ["Cô có nhiều sản phẩm âm nhạc kết hợp với các nhà sản xuất nổi tiếng.", "Cô từng là giám khảo nhiều chương trình truyền hình."],
+    "funFact": "Ca khúc có màu sắc R&B và pop hiện đại.",
+    "options": ["Đông Nhi", "Hồ Ngọc Hà", "Thu Minh", "Mỹ Tâm"]
+  },
+  {
+    "id": "sg-vn-42",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ai là nữ ca sĩ thể hiện ca khúc See Tình?",
+    "answer": "Hoàng Thùy Linh",
+    "clues": ["Cô nổi tiếng với các MV kết hợp văn hóa dân gian.", "Bài hát có giai điệu bắt tai và điệu nhảy lan truyền trên mạng xã hội."],
+    "funFact": "See Tình từng trở thành trào lưu nhảy múa tại nhiều quốc gia.",
+    "options": ["Min", "Hoàng Thùy Linh", "Bích Phương", "Chi Pu"]
+  },
+  {
+    "id": "sg-vn-43",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào nổi tiếng với ca khúc Đừng ai nhắc về anh ấy?",
+    "answer": "Trà My Idol",
+    "clues": ["Nghệ sĩ này từng tham gia Vietnam Idol.", "Ca khúc có giai điệu pop ballad và nội dung về chuyện tình cảm."],
+    "funFact": "Đây là một trong những ca khúc được yêu thích trong sự nghiệp âm nhạc của cô.",
+    "options": ["Trà My Idol", "Văn Mai Hương", "Hiền Hồ", "Bảo Anh"]
+  },
+  {
+    "id": "sg-vn-44",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào nổi tiếng với ca khúc Người lạ ơi?",
+    "answer": "Orange",
+    "clues": ["Cô kết hợp với Karik trong bản hit này.", "Cô từng giành giải quán quân chương trình The Masked Singer Vietnam."],
+    "funFact": "Người lạ ơi nhanh chóng trở thành hiện tượng âm nhạc năm 2018.",
+    "options": ["Amee", "Orange", "Tóc Tiên", "Min"]
+  },
+  {
+    "id": "sg-vn-45",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào thể hiện ca khúc Anh nhà ở đâu thế?",
+    "answer": "Amee",
+    "clues": ["Cô có phong cách âm nhạc ngọt ngào, trẻ trung.", "Cô từng phát hành album dreAMEE."],
+    "funFact": "MV Anh nhà ở đâu thế có sự tham gia của B Ray.",
+    "options": ["Amee", "Orange", "Min", "Chi Pu"]
+  },
+  {
+    "id": "sg-vn-46",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Ca sĩ nào thể hiện ca khúc Có ai thương em như anh?",
+    "answer": "Tóc Tiên",
+    "clues": ["Cô từng hoạt động nghệ thuật tại Mỹ trước khi trở về Việt Nam.", "Cô có phong cách trình diễn mạnh mẽ và hiện đại."],
+    "funFact": "Cô từng giành quán quân chương trình The Remix năm 2015.",
+    "options": ["Đông Nhi", "Tóc Tiên", "Hồ Ngọc Hà", "Thu Minh"]
+  },
+  {
+    "id": "sg-vn-47",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào nổi tiếng với ca khúc Lạ lùng?",
+    "answer": "Vũ.",
+    "clues": ["Anh được biết đến với phong cách indie nhẹ nhàng.", "Các sáng tác thường có giai điệu mộc mạc và lời ca giàu cảm xúc."],
+    "funFact": "Anh được nhiều khán giả gọi là Hoàng tử tình ca indie.",
+    "options": ["Vũ.", "Ngọt", "Đen", "Hà Anh Tuấn"]
+  },
+  {
+    "id": "sg-vn-48",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nhóm nhạc nào thể hiện ca khúc Em không sai, chúng ta sai?",
+    "answer": "Erik",
+    "clues": ["Ca sĩ chính của bài hát từng là thành viên nhóm MONSTAR.", "Ca khúc thuộc thể loại ballad tình cảm."],
+    "funFact": "MV được phát hành vào năm 2020.",
+    "options": ["Erik", "Noo Phước Thịnh", "Đức Phúc", "Quân A.P"]
+  },
+  {
+    "id": "sg-vn-49",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nữ ca sĩ nào nổi tiếng với ca khúc Răng khôn?",
+    "answer": "Phí Phương Anh",
+    "clues": ["Cô từng là quán quân The Face Vietnam.", "Cô bắt đầu hoạt động âm nhạc sau khi nổi tiếng trong lĩnh vực thời trang."],
+    "funFact": "Răng khôn là một trong những sản phẩm âm nhạc được chú ý của cô.",
+    "options": ["Phí Phương Anh", "Amee", "Chi Pu", "Lona"]
+  },
+  {
+    "id": "sg-vn-50",
+    "topic": "singer",
+    "origin": "vn",
+    "question": "Nam ca sĩ nào nổi tiếng với ca khúc Tháng năm?",
+    "answer": "Soobin",
+    "clues": ["Anh từng là thành viên nhóm SpaceSpeakers.", "Anh có phong cách âm nhạc kết hợp R&B và pop."],
+    "funFact": "Anh từng tham gia chương trình truyền hình Anh trai vượt ngàn chông gai.",
+    "options": ["Soobin", "Sơn Tùng M-TP", "Erik", "Isaac"]
+  }
+]
