@@ -1,0 +1,7 @@
+[
+  { "id": "date-1", "mood": "cute", "title": "Voice note 10 giây", "detail": "Gửi 1 câu khen thật lòng bằng tiếng Việt hoặc tiếng Trung." },
+  { "id": "date-2", "mood": "cute", "title": "Chia đôi món ngon", "detail": "Nhường miếng ngon nhất của bạn cho đối phương." },
+  { "id": "date-3", "mood": "fun", "title": "Nhại giọng phim", "detail": "Đọc 1 câu thoại phim nổi tiếng bằng giọng điệu kịch tính." },
+  { "id": "date-4", "mood": "fun", "title": "Ảnh dìm 3 năm trước", "detail": "Mở album cũ và cho đối phương xem 1 tấm chưa từng đăng." },
+  { "id": "date-5", "mood": "deep", "title": "3 điều biết ơn", "detail": "Kể 3 kỷ niệm nhỏ trong tháng qua khiến bạn thấy vui." }
+]

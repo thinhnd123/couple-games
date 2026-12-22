@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sync-1",
+    "category": "Ăn uống",
+    "question": "Nếu tối nay lười nấu ăn, đối phương sẽ chọn món nào?",
+    "options": ["Trà sữa & đồ ăn vặt", "Phở / Bún nóng", "Đồ nướng", "Cơm tấm"]
+  },
+  {
+    "id": "sync-2",
+    "category": "Hẹn hò",
+    "question": "Buổi hẹn lý tưởng nhất của người kia là gì?",
+    "options": ["Đi dạo biển / ngắm hoàng hôn", "Xem phim ở nhà", "Cafe sách yên tĩnh", "Đi chợ đêm ăn vặt"]
+  },
+  {
+    "id": "sync-3",
+    "category": "Tính cách",
+    "question": "Khi đang bực bội, đối phương muốn được làm gì nhất?",
+    "options": ["Được ôm im lặng", "Được mua đồ ngon", "Được nói chuyện thẳng", "Có chút không gian riêng"]
+  },
+  {
+    "id": "sync-4",
+    "category": "Quà tặng",
+    "question": "Món quà nào dễ làm người kia cười nhất?",
+    "options": ["Thư tay / tin nhắn dài", "Đồ công nghệ / phụ kiện", "Một chuyến đi ngắn", "Đồ đôi cute"]
+  }
+]
